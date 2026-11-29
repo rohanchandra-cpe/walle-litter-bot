@@ -16,6 +16,9 @@ obstacle) and an obstacle sighting (report_obstacle: the same obstacle if one is
 route within the store's match radius, on the same side). An obstacle the store had on a
 side this run drove with obstacle watching on, and that this run did not see, is marked
 absent (cleared).
+Since Phase 6 a summary carries its run kind (route, trip or look; older ones are routes).
+A trip's sides_done lists each side it drove (out and back: twice), in counter-clockwise
+numbers like a lap's; a look drives nothing, so it clears nothing.
 """
 
 import json
@@ -33,7 +36,10 @@ def record_route_summary(store, summary, layout, run_dir):
                          f"not {store.source}.")
     run_id = summary["run_id"]
     started = summary.get("started_utc")
-    store.start_run(run_id=run_id, kind="route", scenario=summary.get("scenario"),
+    # Phase 6: "route" (a lap), "trip" (--trip-bin: out to one bin and back) or "look"
+    # (--look-only: one obstacle look, no driving)
+    store.start_run(run_id=run_id, kind=summary.get("kind") or "route",
+                    scenario=summary.get("scenario"),
                     layout=layout, started_utc=started, run_dir=run_dir,
                     laps=summary.get("laps"))
     ids = bin_ids(layout)
@@ -102,6 +108,30 @@ def record_detections(store, run_id, run_dir):
     return n
 
 
+def load_run_review(run_dir):
+    """<run_dir>/run_review.json, written after a person found a whole run's results wrong
+    (2026-11-25: the camera tilt had slipped, so the bin checks dropped the items on top):
+    {"leave_out": "why", ...}. import_runs.py skips such a run; its logs stay as written.
+    {} if there is none."""
+    path = os.path.join(run_dir, "run_review.json")
+    if not os.path.exists(path):
+        return {}
+    with open(path) as f:
+        return json.load(f)
+
+
+def load_obstacle_review(run_dir):
+    """<run_dir>/obstacle_review.json, written after a person checked the run's photos
+    (2026-11-23: tape patches read as paper): {"false_positive": {id: why}, "relabel":
+    {id: {"label", "category", "why"}}}. The run's obstacles.json stays as the robot wrote
+    it. {} if there is none."""
+    path = os.path.join(run_dir, "obstacle_review.json")
+    if not os.path.exists(path):
+        return {}
+    with open(path) as f:
+        return json.load(f)
+
+
 def record_obstacles(store, run_id, run_dir, t_utc=None):
     """Add <run_dir>/obstacles.json (if any): each obstacle with a position becomes a
     detection and a sighting; store obstacles on the sides this run drove (sides_done) that
@@ -112,12 +142,20 @@ def record_obstacles(store, run_id, run_dir, t_utc=None):
         return 0, 0
     with open(path) as f:
         data = json.load(f)
+    review = load_obstacle_review(run_dir)
+    false = {str(k) for k in review.get("false_positive", {})}
+    relabel = {str(k): v for k, v in review.get("relabel", {}).items()}
     before = store.current_obstacles()          # what was on the route before this run
     seen = set()
     n = 0
     for o in data.get("obstacles", []):
         if not o.get("obj_xy") or o.get("action") == "not_confirmed":
             continue                    # a far sighting a closer look didn't confirm
+        if str(o.get("id")) in false:
+            continue                    # reviewed: nothing was there (obstacle_review.json)
+        if str(o.get("id")) in relabel:
+            o = dict(o, label=relabel[str(o["id"])]["label"],
+                     category=relabel[str(o["id"])]["category"])
         photo = os.path.join(run_dir, o["photo"]) if o.get("photo") else None
         det = store.add_detection(run_id, o.get("label") or "unknown",
                                   o.get("category") or "unknown", place="obstacle",

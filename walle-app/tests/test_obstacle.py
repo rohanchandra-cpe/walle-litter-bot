@@ -288,3 +288,51 @@ class TapeRejectTests(unittest.TestCase):
         for name in ("paper towel", "plastic milk jug", "metal drink or coffee can",
                      "crumpled paper"):
             self.assertFalse(VLMDetector.rejects(me, name), name)
+
+
+class ReviewTests(unittest.TestCase):
+    """obstacle_review.json: reviewed false positives are not stored; relabels apply."""
+
+    def test_false_positive_and_relabel(self):
+        import json
+        import tempfile
+        from memory.route_records import record_obstacles
+        from memory.store import MemoryStore
+        root = tempfile.mkdtemp()
+        d = os.path.join(root, "r1")
+        os.makedirs(d)
+        obs = [{"id": 1, "side": 2, "label": "paper_bag", "category": "recycling",
+                "obj_xy": [1.0, 0.67], "action": "detour", "t_utc": "2026-11-23T04:34:00Z"},
+               {"id": 2, "side": 3, "label": "paper_towel", "category": "trash",
+                "obj_xy": [0.59, 0.90], "action": "detour", "t_utc": "2026-11-23T04:35:00Z"}]
+        with open(os.path.join(d, "obstacles.json"), "w") as f:
+            json.dump({"obstacles": obs, "sides_done": [1, 2, 3, 4]}, f)
+        with open(os.path.join(d, "obstacle_review.json"), "w") as f:
+            json.dump({"false_positive": {"2": "tape"},
+                       "relabel": {"1": {"label": "plastic_bag", "category": "trash"}}}, f)
+        with MemoryStore("robot", path=os.path.join(root, "m.sqlite"), embedder=None) as s:
+            s.start_run(run_id="r1", started_utc="2026-11-23T04:30:00Z")
+            self.assertEqual(record_obstacles(s, "r1", d)[0], 1)
+            now = s.current_obstacles()
+            self.assertEqual([(o["side"], o["label"], o["category"]) for o in now],
+                             [(2, "plastic_bag", "trash")])
+
+    def test_run_left_out(self):
+        """run_review.json leave_out: import_runs skips the whole run."""
+        import json
+        import tempfile
+        from memory import import_runs
+        from memory.store import MemoryStore
+        root = tempfile.mkdtemp()
+        for rid in ("r1", "r2"):
+            os.makedirs(os.path.join(root, "runs", rid))
+            with open(os.path.join(root, "runs", rid, "summary.json"), "w") as f:
+                json.dump({"run_id": rid, "source": "robot", "kind": "route", "status": "done",
+                           "started_utc": "2026-11-25T02:16:00Z", "events": []}, f)
+        with open(os.path.join(root, "runs", "r2", "run_review.json"), "w") as f:
+            json.dump({"leave_out": "camera tilt slipped"}, f)
+        db = os.path.join(root, "m.sqlite")
+        import_runs.main(["--runs", os.path.join(root, "runs"), "--db", db, "--no-embed"])
+        with MemoryStore("robot", path=db, embedder=None) as s:
+            self.assertTrue(s.has_run("r1"))
+            self.assertFalse(s.has_run("r2"))
