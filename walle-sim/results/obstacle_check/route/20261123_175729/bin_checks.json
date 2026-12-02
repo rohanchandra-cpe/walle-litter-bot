@@ -1,0 +1,42 @@
+{
+ "run_id": "20261123_175731",
+ "source": "sim",
+ "checks": [
+  {
+   "method": "tilt",
+   "overflow_level": 0,
+   "on_top_count": 0,
+   "litter_count": 0,
+   "outcome": "clean",
+   "level_by_count": 0,
+   "level_by_height": 0,
+   "top_height_above_rim_m": null,
+   "top_cut_off": false,
+   "rim_visible": true,
+   "bin_found": {
+    "level": true,
+    "up": true
+   },
+   "on_top": [],
+   "litter": [],
+   "not_litter": [],
+   "dist_from_width_m": 0.742,
+   "step": 6,
+   "facing_step": 5,
+   "t_utc": "2026-11-23T17:58:22+00:00",
+   "bin": "bin_3",
+   "bin_id": 3,
+   "level_photo": "photos/bin_3_step6.jpg",
+   "up_photo": "photos/bin_3_step6_up.jpg",
+   "up_tilt_deg": 15.0,
+   "expected_dist_m": 0.808,
+   "echo_us": 4337,
+   "truth": {
+    "overflow_level": 0,
+    "on_top_count": 0,
+    "litter_count": 0,
+    "outcome": "clean"
+   }
+  }
+ ]
+}

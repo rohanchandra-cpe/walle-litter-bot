@@ -2522,3 +2522,203 @@ Work done before the ledger started, summarized from git history:
 - **Open / next:** the user stops both launches (or `make down && make up`, which also
   clears ~19 stale `/pico_pilot` participants) and starts one `make launch`; then prompt 1
   again. Run `20261125_200224` has no summary, so it isn't in the robot store.
+
+### 2026-11-29: Phase 7 start prompt: evaluate against the partner's KPI framework
+
+- **Phase:** 7 (being redefined)
+- **Branch / commit:** main @ a3e45eb (uncommitted)
+- **Asked for:** a start prompt for the agent that will run Phase 7. The phase must be
+  refactored first: "Forget all that for now" (our own metrics and the LLM judge); use
+  Aya's "WALL-E Evaluation Framework and KPIs" document as the guide, and develop new Python
+  test files for collecting and evaluating experiments against its metrics.
+- **Done:**
+  - Start prompt (`docs/handoff/phase6-to-phase-7/phase-7-prompt.md`). It makes the document
+    (outside the repo: `Final Project/WALL-E Evaluation Framework and KPIs.docx.pdf`) the
+    authority and summarizes its 3 evaluations, 7 mission KPIs, outcome codes and records.
+  - It maps today's run files to the KPIs and lists the gaps: no commit, firmware or operator
+    in runs; no interventions or contacts; no stop zones; no agent trace on robot runs; no
+    litter IDs; sim detection uses truth.
+  - It lists the files and tests to build and 8 open decisions for plan mode.
+- **Verified:** the document read in full; the file references checked against the repo.
+  Not run by an agent yet.
+- **Scope:** Drift, agreed by the user in this request: Phase 7 changes from "metrics and LLM
+  judge" to the KPI framework. `ROADMAP.md` is not edited yet. The Phase 7 session rewrites
+  it in plan mode, with the user.
+- **Decisions:** the LLM judge and self-chosen metrics are dropped; the KPI document is the
+  guide for Phase 7 (to be copied into the ROADMAP decision log by the Phase 7 session).
+- **Open / next:**
+  - Phase 6's robot "Done when" boxes are still unticked.
+  - Whether to copy the KPI document into the repository is the user's call.
+- **Also:** a session summary for the handoff
+  (`docs/handoff/phase6-to-phase-7/session-2026-11-29-summary.md`), written from the ledger
+  entries of 2026-11-23 to 2026-11-29.
+
+### 2026-11-29: Phase 7 session start: Phase 6 closed, KPI document copied in, branch cut
+
+- **Phase:** 6 (closed) / 7 (start, before plan mode)
+- **Branch / commit:** `walle-phase-7` (cut from `origin/main` @ a3e45eb, upstream unset so
+  it can't push to `main`) @ uncommitted
+- **Asked for:** read the Phase 7 start prompt and the session summary in
+  `docs/handoff/phase6-to-phase-7/`. Asked about Phase 6's two open robot boxes, the user
+  answered "Both done, tick them"; asked whether to copy Aya's KPI document into the repo,
+  the user chose "Copy to docs/eval/".
+- **Done:**
+  - Read the prompt, the summary, the KPI document (all 5 pages), `ROADMAP.md` and the
+    ledger entries 2026-11-24 to 2026-11-29.
+  - `ROADMAP.md`: Phase 6's two robot boxes ticked and its status set to done 2026-11-29.
+    Phase 7 not edited yet (rewritten in plan mode).
+  - `docs/eval/walle-evaluation-framework-kpis.pdf`: byte-identical copy of
+    `Final Project/WALL-E Evaluation Framework and KPIs.docx.pdf` (SHA-256 checked).
+- **Verified:** the PDF copy by checksum. Phase 6's robot boxes rest on the user's word; the
+  individual acceptance runs and the `facts.py` comparison are not recorded in this ledger.
+- **Scope:** In scope.
+- **Decisions:** Phase 6 closed (user); the KPI document lives in `docs/eval/`.
+- **Open / next:** plan mode for Phase 7: read the code the phase touches, settle the 8 open
+  decisions, rewrite Phase 7 in `ROADMAP.md`, then copy the plan to
+  `docs/plans/phase-7-plan.md`.
+
+### 2026-12-01: Project report checked against the repo; application section added
+
+- **Phase:** none (report writing; Phase 7 not started)
+- **Branch / commit:** `walle-phase-7` @ uncommitted (only this entry; the paper lives outside
+  the repo, `~/Downloads/main(1).tex`)
+- **Asked for:** read the report draft, the ledger and the code, and make the paper describe
+  the project accurately: "the correct tools", "the results match", and the servo and
+  ultrasonic sensor included. The user chose "Add the application" over "fix facts only".
+- **Done (in the paper):**
+  - Pilot numbers in Table III checked against `walle-pilot/data/results/pilot_summary.md`:
+    all match. Session-check values, CW turn readings, B odometry 47.8 cm, 112 ms gap: match.
+  - Corrected: HC-SR04 pins GP6/GP7 → GP17/GP16 (pilot firmware still used GP6/GP7);
+    shakedown deletion was SD001–SD019 (the log holds SD020–SD040), not SD021–SD039.
+  - Added: tilt servo (FS5106B, GP22, buck supply, calibration), sonar/servo on shared
+    micro-ROS messages, closed-loop firmware (pilot was open loop), the 11 WALL-E agent tools
+    replacing the old Module 8 tool table, the architecture figure, and a new Section VI with
+    the Phase 1–6 results (from ROADMAP/ledger/`robot_runs.csv`) plus Table IV.
+- **Verified:** compiled with pdflatex (IEEEtran, stub bib): no errors, no overfull boxes,
+  10 pages; figure and tables looked at as rendered pages.
+- **Not verified:** the shakedown figures 92.0 cm (A, 3.33 s), B 49.2 cm (SD 0.6), 69° and
+  430° come from runs not in the committed log; retained SD020 reads 79° / ~455°.
+- **Scope:** In scope (paper only; no code or frozen study files touched).
+- **Decisions:** none.
+- **Open / next:** bib entries for YOLO-World, ROSA, Qwen and Gazebo; author contributions for
+  Section VI; possibly a new title; Phase 7 KPI results when they exist.
+
+### 2026-12-02: Submission check: README, tools table, experiments, .gitignore, example config
+
+- **Phase:** none (final project submission; Phase 7 not started)
+- **Branch / commit:** `walle-phase-7` @ uncommitted
+- **Asked for:** make sure the repository has: all project code; a README (title, description,
+  goal, hardware, setup with Docker / exact Ollama models / dependencies, sim and robot runs
+  with example commands and expected output, repository structure); a ROSA tools table (what,
+  inputs, outputs, safety checks); the experiments' raw data, analysis scripts and rerun
+  instructions; a `.gitignore` and an example configuration such as `wifi_config.example.h`.
+- **Done:**
+  - `README.md` rewritten (was 28 lines pointing at `walle-pilot/`): all the sections asked
+    for, the 11-tool table from `agent/walle_tools.py`, and an Experiments section.
+  - Root `.gitignore` (there was none): `wifi_config.h`, weights (`weights/`, `*.pt`, …),
+    `*.sqlite`, `.DS_Store`, `.vscode/`, `__pycache__/`, `.env`. The three 340 MB CLIP copies,
+    `.DS_Store` and `.vscode/` no longer show as untracked. No tracked file is newly ignored.
+  - `walle-pilot/firmware/esp32cam_camera/wifi_config.example.h` (placeholders; the ESP32 had
+    no example although `walle-pilot/README.md` and the sketch refer to one).
+  - `walle-app/analysis/app_results.py` + `robot_truth.yaml`: rebuilds the report's Table IV
+    from committed run files and writes `walle-app/results/app_results.{md,json}`. Robot truth
+    (bin states, obstacle contact) copied from the ledger entries of 2026-11-22/23, cited per run.
+  - `walle-sim/results/`: the sim checks' pass/fail JSON (217 files, 2.9 MB) copied from the
+    git-ignored `walle-sim/data/`, so the sim column has its raw data in git.
+  - `Makefile`: `pilot-analyze`, `sim-export`, `app-results`.
+- **Verified:**
+  - `app_results.py` on the host and in the pilot container: every Table IV value matches the
+    paper except "level ±1 8/8": the script gives 5/5, because run `20261122_145845`'s true
+    levels for bins 1, 3, 4 are not written down anywhere (the ledger gives only the score).
+    The sim bin row reads "4/4 right (9/10 bin-check runs pass)": one failing development run.
+  - `pilot/analyze.py` rerun in the pilot image on a scratch copy of the committed data:
+    `pilot_summary.md` and `.json` identical to the committed ones. The frozen files were not
+    touched.
+  - Unit tests: host OK (10 skipped); pilot container 170 tests OK.
+  - README commands checked against the Makefile, `walle_agent.py` (ready line, `You>`,
+    approval text) and the harness print statements. Not run end to end from a fresh clone.
+- **Scope:** In scope (documentation and packaging; no application or frozen study code changed).
+- **Decisions:** none.
+- **Open / next:** for the user to commit: the new files above, `walle-sim/results/`, the
+  untracked robot runs `walle-app/results/route/20261129_*` and the `robot_runs.csv` rows; ask
+  before `docs/handoff/phase6-to-phase-7/`, `docs/eval/` (Aya's document) and `_props.jpg`.
+
+### 2026-12-02: README tested as a first-time user; two fixes
+
+- **Phase:** none (submission packaging)
+- **Branch / commit:** `walle-phase-7` @ uncommitted
+- **Asked for:** "test the instructions you put in the readme to see if a user, who has never
+  used walle before, could actually get it to work". (Removing RQ3 from the repo was raised
+  first and is tabled by the user; nothing changed for it.)
+- **Done:**
+  - Fresh `git clone` of HEAD in the scratchpad, with the uncommitted files that would be
+    committed copied over (not `docs/eval/`, the phase 6→7 handoff or `_props.jpg`).
+  - Fixed `walle-app/detect/detector.py`: it now creates `walle-app/models/clip/`. Both
+    images link `~/.cache/clip` there; in a fresh checkout the link dangles and CLIP's
+    `os.makedirs(root, exist_ok=True)` raises `FileExistsError` (reproduced in the pilot
+    image on the clone), so the detector failed on first use. Not seen before because
+    `models/clip/` already existed here.
+  - README: bin 1 position (−0.502 → −0.622, what `park.py` prints since the bins moved to
+    0.88 m; also fixed in `walle-app/README.md`); new setup step 5, rebuilding the robot
+    memory store (`import_runs.py --rebuild`), without which the agent's history answers
+    say "no data"; how to stop the sim; the harmless RTPS SHM error line; lap time.
+- **Verified:**
+  - In the clone: every README link and repository path exists; every `make` target named
+    exists; Wi-Fi example copies are git-ignored; host unit tests OK; `make app-results` OK;
+    `park.py` runs; `docker compose config` valid for both projects.
+  - Ollama: all 5 model names in the README are installed under those names.
+  - Sim (existing `walle-sim` container, this checkout): `make sim-launch WORLD=park
+    SCENARIO=mixed GUI=false PROFILE=plastic_pid` then `make sim-route-check`: PASS in
+    2.5 min, output in the README's format. Agent in sim with `--auto-approve --once` (a
+    history prompt, no motion): ready line exactly as in the README, sensible answer.
+  - Pilot image on the clone: agent `--no-motion --store robot` with no store → "no data";
+    after `import_runs.py --rebuild` (37 runs added, 2 skipped) it answers from 37 runs;
+    `facts.py` runs.
+  - CLIP fix: the failing call succeeds after the new `makedirs` on the clone; the full
+    detector load (≈370 MB of downloads) was not run.
+- **Not verified:** image builds from scratch (`make build` / `make sim-up` were cached,
+  not run with `--no-cache`); firmware build and flashing; anything on the robot (`make
+  launch`, the agent with motion); `make sim-bin-check`, `sim-obstacle-check`,
+  `sim-agent-check` (not rerun today); the Intel/Windows platform note.
+- **Scope:** In scope. The detector change is a one-line setup fix; no behavior change once
+  the folder exists.
+- **Decisions:** none.
+- **Open / next:** RQ3 removal, tabled by the user. `detect/probe_prompts.py` (a dev tool)
+  loads YOLO-World without the detector and could hit the same CLIP error on a fresh clone.
+
+## 2026-12-02 — RQ3 marked as future work in the docs
+
+- **Asked:** remove RQ3 from the repository (already gone from the paper and slides). After
+  reviewing what removal would break, the user chose instead to keep RQ3 and add a note that
+  there was no time to test it and it is kept as future work.
+- **Done:**
+  - `README.md`: the intro names RQ1 and RQ2 as the study and RQ3 as designed, coded, not run,
+    future work; the Depth Anything download is marked as only needed for RQ3; the experiments
+    section says the RQ3 part of `pilot_summary` is empty (0 of 64 placements) and why; the
+    `sim_trials.py rq3` mention is marked future work.
+  - `CLAUDE.md`: project overview says the study is done for RQ1 and RQ2, RQ3 is future work.
+  - `walle-pilot/README.md`: RQ3 table row marked future work, plus a short note under the
+    table; the analysis description marks RQ3 as not run.
+  - `walle-sim/README.md`: RQ3 table row and section heading marked future work, with a note.
+  - `ROADMAP.md`: decision-log row.
+- **Verified:** each replaced passage matched exactly once (scripted, asserted). That RQ3 has
+  no robot data was checked in `walle-pilot/data/results/pilot_summary.md` ("analyzed 0").
+- **Not verified:** nothing run; documentation only.
+- **Scope:** Narrower than first asked (notes instead of removal), by the user's choice. No
+  code, frozen study file (`pilot.yaml`, `pilot/`, `data/`), handoff, earlier ledger entry or
+  `docs/eval/` was changed. `walle-pilot/ROSA_AGENT.md` (legacy agents, still working) left as is.
+- **Decisions:** RQ3 kept as future work (ROADMAP decision log, 2026-12-02).
+- **Open / next:** the paper's "level ±1 8/8" vs `app_results.py`'s 5/5 (missing truth levels
+  for run 20261122_145845); commit of the submission work, when the user asks.
+
+## 2026-12-02 — Bin level accuracy: the paper reports 5/5
+
+- **Asked:** settle the paper's "level ±1 8/8" vs `app_results.py`'s 5/5.
+- **Done:** the user decided the paper reports **5/5**: the true levels of bins 1, 3 and 4 in
+  run 20261122_145845 were never recorded, so only 5 of the 8 fair-test bins can be scored.
+  `ROADMAP.md` Phase 4's robot criterion gets a dated note next to its original "8/8" (the
+  2026-11-22 text and decision-log row are left as written).
+- **Verified:** `walle-app/results/app_results.md` already shows 5/5; no other current doc
+  claims 8/8.
+- **Not verified:** the paper itself (not in this repository).
+- **Scope:** In scope. **Decisions:** level ±1 reported as 5/5. **Open / next:** none.

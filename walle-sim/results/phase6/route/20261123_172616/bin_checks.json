@@ -1,0 +1,133 @@
+{
+ "run_id": "20261123_172618",
+ "source": "sim",
+ "checks": [
+  {
+   "method": "tilt",
+   "overflow_level": 0,
+   "on_top_count": 0,
+   "litter_count": 6,
+   "outcome": "litter",
+   "level_by_count": 0,
+   "level_by_height": 0,
+   "top_height_above_rim_m": null,
+   "top_cut_off": false,
+   "rim_visible": true,
+   "bin_found": {
+    "level": true,
+    "up": true
+   },
+   "on_top": [],
+   "litter": [
+    {
+     "label": "plastic_bottle",
+     "category": "recycling",
+     "conf": 1.0,
+     "bbox": [
+      175.2,
+      135.4,
+      277.3,
+      174.0
+     ],
+     "obj_xy": [
+      -0.315,
+      1.506
+     ]
+    },
+    {
+     "label": "plastic_bottle",
+     "category": "recycling",
+     "conf": 1.0,
+     "bbox": [
+      229.3,
+      131.4,
+      309.0,
+      160.5
+     ],
+     "obj_xy": [
+      -0.328,
+      1.731
+     ]
+    },
+    {
+     "label": "wrapper",
+     "category": "trash",
+     "conf": 1.0,
+     "bbox": [
+      53.4,
+      142.3,
+      85.7,
+      170.4
+     ],
+     "obj_xy": [
+      -0.558,
+      1.323
+     ]
+    },
+    {
+     "label": "can",
+     "category": "recycling",
+     "conf": 1.0,
+     "bbox": [
+      43.3,
+      131.4,
+      86.3,
+      159.7
+     ],
+     "obj_xy": [
+      -0.704,
+      1.388
+     ]
+    },
+    {
+     "label": "can",
+     "category": "recycling",
+     "conf": 1.0,
+     "bbox": [
+      103.6,
+      133.6,
+      150.2,
+      169.6
+     ],
+     "obj_xy": [
+      -0.483,
+      1.408
+     ]
+    },
+    {
+     "label": "wrapper",
+     "category": "trash",
+     "conf": 1.0,
+     "bbox": [
+      91.9,
+      146.0,
+      128.9,
+      178.6
+     ],
+     "obj_xy": [
+      -0.436,
+      1.333
+     ]
+    }
+   ],
+   "not_litter": [],
+   "dist_from_width_m": 0.724,
+   "step": 4,
+   "facing_step": 3,
+   "t_utc": "2026-11-23T17:26:51+00:00",
+   "bin": "bin_4",
+   "bin_id": 4,
+   "level_photo": "photos/bin_4_step4.jpg",
+   "up_photo": "photos/bin_4_step4_up.jpg",
+   "up_tilt_deg": 15.0,
+   "expected_dist_m": 0.811,
+   "echo_us": 2856,
+   "truth": {
+    "overflow_level": 0,
+    "on_top_count": 0,
+    "litter_count": 6,
+    "outcome": "litter"
+   }
+  }
+ ]
+}

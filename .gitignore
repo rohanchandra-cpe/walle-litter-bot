@@ -1,0 +1,33 @@
+# Repository-wide ignores. Each project folder (walle-pilot/, walle-app/, walle-sim/) has its
+# own .gitignore for its build outputs and data.
+
+# Secrets: Wi-Fi passwords. Copy the wifi_config.example.h next to each, never commit the real one.
+wifi_config.h
+
+# Model weights (downloaded on first use, ~340 MB each for CLIP)
+weights/
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# Memory stores (rebuilt with walle-app/memory/import_runs.py)
+*.sqlite
+*.sqlite-*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editors and OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Local environment overrides
+.env
+.claude/settings.local.json

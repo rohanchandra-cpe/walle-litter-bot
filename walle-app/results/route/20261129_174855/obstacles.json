@@ -1,0 +1,219 @@
+{
+ "run_id": "20261129_174855",
+ "source": "robot",
+ "kind": "route",
+ "sides_done": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "looks": [
+  {
+   "step": 0,
+   "side": 1,
+   "kind": "corner_look",
+   "t_utc": "2026-11-29T17:49:36+00:00",
+   "photo": "photos/side1_step0_look.jpg",
+   "tilt_deg": -15.05,
+   "pose": [
+    0.0,
+    0.0,
+    -0.01
+   ],
+   "seconds": 11.868,
+   "items": [
+    {
+     "label": "can",
+     "category": "recycling",
+     "conf": null,
+     "bbox": [
+      280.3,
+      94.1,
+      370.6,
+      354.2
+     ],
+     "center": [
+      0.4053,
+      0.008
+     ],
+     "radius_m": 0.03,
+     "width_m": 0.0429,
+     "dist_m": 0.4054,
+     "cut": false,
+     "along": 0.4053,
+     "cross": 0.008,
+     "blocks": true,
+     "small": false,
+     "vlm_name": "metal drink or coffee can",
+     "vlm_description": "A cylindrical metal can with a light blue rim and cream-colored label featuring text and a silhouette design, exhibiting a slight metallic sheen."
+    }
+   ],
+   "rejected": [
+    {
+     "label": "not_trash",
+     "bbox": [
+      508.0,
+      2.7,
+      639.5,
+      58.7
+     ],
+     "vlm_name": "black bin",
+     "vlm_description": "A matte black rectangular object with smooth edges and no visible shine, consistent in shape and material with a standard household trash bin."
+    }
+   ]
+  },
+  {
+   "step": 5,
+   "side": 2,
+   "kind": "corner_look",
+   "t_utc": "2026-11-29T17:50:57+00:00",
+   "photo": "photos/side2_step5_look.jpg",
+   "tilt_deg": -15.05,
+   "pose": [
+    0.995,
+    0.0002,
+    88.91
+   ],
+   "seconds": 7.543,
+   "items": [
+    {
+     "label": "paper_towel",
+     "category": "trash",
+     "conf": null,
+     "bbox": [
+      470.4,
+      143.0,
+      541.4,
+      186.2
+     ],
+     "center": [
+      1.2615,
+      0.8997
+     ],
+     "radius_m": 0.0469,
+     "width_m": 0.0937,
+     "dist_m": 0.9382,
+     "cut": false,
+     "along": 0.8997,
+     "cross": -0.2615,
+     "blocks": false,
+     "small": false,
+     "vlm_name": "tissue",
+     "vlm_description": "A crumpled, matte white object with soft folds and no visible shine, consistent in texture and form with a used tissue."
+    }
+   ],
+   "rejected": []
+  },
+  {
+   "step": 10,
+   "side": 3,
+   "kind": "corner_look",
+   "t_utc": "2026-11-29T17:52:48+00:00",
+   "photo": "photos/side3_step10_look.jpg",
+   "tilt_deg": -15.05,
+   "pose": [
+    1.0002,
+    0.9956,
+    -178.1
+   ],
+   "seconds": 10.252,
+   "items": [],
+   "rejected": [
+    {
+     "label": "not_trash",
+     "bbox": [
+      600.3,
+      131.5,
+      638.7,
+      170.9
+     ],
+     "vlm_name": "black bin",
+     "vlm_description": "The object appears to be made of dark material, possibly plastic or metal, with a smooth surface that reflects light slightly. Its shape is somewhat cylindrical but not perfectly round, suggesting it could be a container or bin."
+    }
+   ]
+  },
+  {
+   "step": 15,
+   "side": 4,
+   "kind": "corner_look",
+   "t_utc": "2026-11-29T17:54:07+00:00",
+   "photo": "photos/side4_step15_look.jpg",
+   "tilt_deg": -15.05,
+   "pose": [
+    -0.002,
+    1.0015,
+    -89.19
+   ],
+   "seconds": 5.423,
+   "items": [],
+   "rejected": [
+    {
+     "label": "not_trash",
+     "bbox": [
+      0.0,
+      118.1,
+      400.0,
+      185.8
+     ],
+     "vlm_name": "carpet",
+     "vlm_description": "A cylindrical object with a textured, light gray surface that appears to be made of a fibrous material, possibly resembling carpet. It has a slightly uneven texture and lacks any distinct shine."
+    }
+   ]
+  }
+ ],
+ "obstacles": [
+  {
+   "id": 1,
+   "step": 0,
+   "side": 1,
+   "t_utc": "2026-11-29T17:49:36+00:00",
+   "found_by": "look",
+   "label": "can",
+   "category": "recycling",
+   "conf": null,
+   "radius_m": 0.03,
+   "obj_xy": [
+    0.4053,
+    0.008
+   ],
+   "position_source": "camera",
+   "camera_xy": [
+    0.4053,
+    0.008
+   ],
+   "camera_cut": false,
+   "sonar_xy": null,
+   "sonar": null,
+   "along": 0.4053,
+   "cross": 0.008,
+   "photo": "photos/side1_step0_look.jpg",
+   "pose": [
+    0.0,
+    0.0,
+    -0.01
+   ],
+   "action": "detour",
+   "detour": {
+    "start_along": 0.1553,
+    "end_along": 0.8453,
+    "offset_m": 0.204,
+    "depth_m": 0.25,
+    "rejoins_corner": false,
+    "group": [
+     1
+    ]
+   },
+   "confirmed": true,
+   "bbox": [
+    280.3,
+    94.1,
+    370.6,
+    354.2
+   ],
+   "vlm_name": "metal drink or coffee can",
+   "vlm_description": "A cylindrical metal can with a light blue rim and cream-colored label featuring text and a silhouette design, exhibiting a slight metallic sheen."
+  }
+ ],
+ "truth": null
+}

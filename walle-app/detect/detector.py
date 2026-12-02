@@ -60,7 +60,9 @@ class Detector:
         self.model_name = model or self.cfg["model"]
         path = self.model_name if os.path.isabs(self.model_name) else os.path.join(
             MODELS_DIR, self.model_name)
-        os.makedirs(MODELS_DIR, exist_ok=True)
+        # models/clip too: the images link ~/.cache/clip there, and CLIP's download fails
+        # (FileExistsError on the dangling link) in a fresh checkout without it
+        os.makedirs(os.path.join(MODELS_DIR, "clip"), exist_ok=True)
         if not os.path.exists(path):
             cwd = os.getcwd()            # ultralytics downloads a bare name into the cwd
             try:

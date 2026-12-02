@@ -9,7 +9,7 @@ then on the robot.
 |---|---|---|---|
 | RQ1 | A: calibrated timed 50 cm vs B: encoder-targeted stop | `rq1_lane` or `motion_area` | `rq1`, `motion --only straight` |
 | RQ2 | wheel-only vs EKF heading on the same ~90° open-loop turn | `rq2_protractor` or `motion_area` | `rq2`, `motion --only turn` |
-| RQ3 | HC-SR04 vs calibrated monocular depth, 4 objects × 8 distances × 2 angles | `rq3_ranging`, `rq3_ranging_dim` | `rq3`, `range`, `calibrate-depth` |
+| RQ3 (future work) | HC-SR04 vs calibrated monocular depth, 4 objects × 8 distances × 2 angles | `rq3_ranging`, `rq3_ranging_dim` | `rq3`, `range`, `calibrate-depth` |
 | agents | ROSA tools (look, approach, search_for, …) | `inspection_room` | the agents in `walle-pilot/` |
 | WALL-E app | the park: 1 m square route, bins, litter, an obstacle | `park` (built at launch from a scenario) | `park-check`, `route-check` (Phase 1) |
 
@@ -128,7 +128,10 @@ To run the frozen seed-42 schedule instead (warm-ups included, RQ1 and RQ2 inter
 use `motion --session 1`, then `2`, then `3` in `motion_area`. The schedule is generated into
 the run folder the first time.
 
-### RQ3
+### RQ3 (future work)
+
+RQ3 was not run on the robot: we did not have time, and it is kept as future work. The sim
+world and harness commands below still work and are the starting point for running it later.
 
 Start the ranging room:
 

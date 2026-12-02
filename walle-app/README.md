@@ -49,7 +49,7 @@ to the bin's center, along the diagonal) is the larger of:
   whole bin with `robot.camera.frame_margin` of the frame left free: **0.71 m** with the
   measured camera (10.3 cm high, 12 cm ahead of the axle; 47° × 60° nominal field of view).
 
-Put the bins at the positions `python3 walle-app/park.py` prints (bin 1 at (−0.502, −0.502)).
+Put the bins at the positions `python3 walle-app/park.py` prints (bin 1 at (−0.622, −0.622)).
 
 Each bin has a **type** (`bins.types`, 2026-11-18): bins 1 and 3 are trash, bins 2 and 4 are
 recycling. A scenario can override one (`type: recycling`). The memory store uses it to judge

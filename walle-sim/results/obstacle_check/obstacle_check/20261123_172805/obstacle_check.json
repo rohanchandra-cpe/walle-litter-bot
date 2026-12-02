@@ -1,0 +1,1635 @@
+{
+ "cases": [
+  {
+   "name": "random_11",
+   "pass": true,
+   "exit": 0,
+   "minutes": 1.9,
+   "results": "/workspace/walle-sim/data/obstacle_check/route/20261123_172818",
+   "checks": {
+    "run finished": [
+     true,
+     "done"
+    ],
+    "ends within 5 cm of the start": [
+     true,
+     "0.9 cm, heading +2.1 deg"
+    ],
+    "bin_2 whole bin in frame": [
+     true,
+     "bearing to bin -0.2 deg, extent 0.34 wide / 0.62 tall of the half-frame, photo photos/bin_2_step3.jpg"
+    ],
+    "bin_3 whole bin in frame": [
+     true,
+     "bearing to bin +0.6 deg, extent 0.35 wide / 0.60 tall of the half-frame, photo photos/bin_3_step8.jpg"
+    ],
+    "bin_4 whole bin in frame": [
+     true,
+     "bearing to bin +1.3 deg, extent 0.37 wide / 0.62 tall of the half-frame, photo photos/bin_4_step13.jpg"
+    ],
+    "bin_1 whole bin in frame": [
+     true,
+     "bearing to bin -2.0 deg, extent 0.41 wide / 0.62 tall of the half-frame, photo photos/bin_1_step18.jpg"
+    ],
+    "bin_2 centered": [
+     true,
+     "true bearing -0.2 deg, 1 looks, +1.3 deg from the configured heading"
+    ],
+    "bin_3 centered": [
+     true,
+     "true bearing +0.6 deg, 1 looks, -0.7 deg from the configured heading"
+    ],
+    "bin_4 centered": [
+     true,
+     "true bearing +1.3 deg, 1 looks, -2.6 deg from the configured heading"
+    ],
+    "bin_1 centered": [
+     true,
+     "true bearing -2.0 deg, 1 looks, +1.8 deg from the configured heading"
+    ],
+    "bin_2 detections (level)": [
+     true,
+     "bin seen: bin_2, 0 items (0 on top)"
+    ],
+    "bin_2 detections (up)": [
+     true,
+     "bin seen: bin_2, 0 items (0 on top)"
+    ],
+    "bin_3 detections (level)": [
+     true,
+     "bin seen: bin_3, 0 items (0 on top)"
+    ],
+    "bin_3 detections (up)": [
+     true,
+     "bin seen: bin_3, 0 items (0 on top)"
+    ],
+    "bin_4 detections (level)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "bin_4 detections (up)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "bin_1 detections (level)": [
+     true,
+     "bin seen: bin_1, 0 items (0 on top)"
+    ],
+    "bin_1 detections (up)": [
+     true,
+     "bin seen: bin_1, 0 items (0 on top)"
+    ],
+    "detections in the memory store": [
+     true,
+     "0 in walle-app/data/memory/sim.sqlite, 0 expected (0 in detections.json, the two looks' overlap left out)"
+    ],
+    "bin_2 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_3 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_4 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_1 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin checks in the memory store": [
+     true,
+     "4 judged in sim.sqlite, 4 in bin_checks.json"
+    ],
+    "never drove with the camera tilted": [
+     true,
+     "0 motion commands refused while tilted"
+    ],
+    "obstacle found and passed": [
+     true,
+     "plastic_bottle (recycling) by the look, detour; truth plastic_bottle upright at 0.45 of side 4"
+    ],
+    "obstacle position within 10 cm": [
+     true,
+     "2.4 cm (from the camera; camera [0.0009, 0.5788], sonar None, truth [0.0, 0.555])"
+    ],
+    "no collision with the obstacle": [
+     true,
+     "closest 8.2 cm (body vs the plastic_bottle's upright outline)"
+    ],
+    "obstacle in the memory store": [
+     true,
+     "1 current obstacle(s) last seen in this run"
+    ]
+   }
+  },
+  {
+   "name": "random_12",
+   "pass": true,
+   "exit": 0,
+   "minutes": 1.9,
+   "results": "/workspace/walle-sim/data/obstacle_check/route/20261123_173027",
+   "checks": {
+    "run finished": [
+     true,
+     "done"
+    ],
+    "ends within 5 cm of the start": [
+     true,
+     "0.3 cm, heading +0.6 deg"
+    ],
+    "bin_2 whole bin in frame": [
+     true,
+     "bearing to bin +1.8 deg, extent 0.40 wide / 0.61 tall of the half-frame, photo photos/bin_2_step3.jpg"
+    ],
+    "bin_3 whole bin in frame": [
+     true,
+     "bearing to bin -0.9 deg, extent 0.36 wide / 0.60 tall of the half-frame, photo photos/bin_3_step8.jpg"
+    ],
+    "bin_4 whole bin in frame": [
+     true,
+     "bearing to bin +1.5 deg, extent 0.38 wide / 0.62 tall of the half-frame, photo photos/bin_4_step13.jpg"
+    ],
+    "bin_1 whole bin in frame": [
+     true,
+     "bearing to bin -2.0 deg, extent 0.41 wide / 0.63 tall of the half-frame, photo photos/bin_1_step18.jpg"
+    ],
+    "bin_2 centered": [
+     true,
+     "true bearing +1.8 deg, 1 looks, -1.2 deg from the configured heading"
+    ],
+    "bin_3 centered": [
+     true,
+     "true bearing -0.9 deg, 2 looks, +0.5 deg from the configured heading"
+    ],
+    "bin_4 centered": [
+     true,
+     "true bearing +1.5 deg, 2 looks, -2.7 deg from the configured heading"
+    ],
+    "bin_1 centered": [
+     true,
+     "true bearing -2.0 deg, 1 looks, +1.8 deg from the configured heading"
+    ],
+    "bin_2 detections (level)": [
+     true,
+     "bin seen: bin_2, 0 items (0 on top)"
+    ],
+    "bin_2 detections (up)": [
+     true,
+     "bin seen: bin_2, 0 items (0 on top)"
+    ],
+    "bin_3 detections (level)": [
+     true,
+     "bin seen: bin_3, 0 items (0 on top)"
+    ],
+    "bin_3 detections (up)": [
+     true,
+     "bin seen: bin_3, 0 items (0 on top)"
+    ],
+    "bin_4 detections (level)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "bin_4 detections (up)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "bin_1 detections (level)": [
+     true,
+     "bin seen: bin_1, 0 items (0 on top)"
+    ],
+    "bin_1 detections (up)": [
+     true,
+     "bin seen: bin_1, 0 items (0 on top)"
+    ],
+    "detections in the memory store": [
+     true,
+     "0 in walle-app/data/memory/sim.sqlite, 0 expected (0 in detections.json, the two looks' overlap left out)"
+    ],
+    "bin_2 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_3 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_4 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_1 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin checks in the memory store": [
+     true,
+     "4 judged in sim.sqlite, 4 in bin_checks.json"
+    ],
+    "never drove with the camera tilted": [
+     true,
+     "0 motion commands refused while tilted"
+    ],
+    "obstacle found and passed": [
+     true,
+     "can (recycling) by the look, detour; truth can upright at 0.31 of side 1"
+    ],
+    "obstacle position within 10 cm": [
+     true,
+     "0.3 cm (from the camera; camera [0.3164, -0.0002], sonar None, truth [0.313, 0.0])"
+    ],
+    "no collision with the obstacle": [
+     true,
+     "closest 7.7 cm (body vs the can's upright outline)"
+    ],
+    "obstacle in the memory store": [
+     true,
+     "1 current obstacle(s) last seen in this run"
+    ]
+   }
+  },
+  {
+   "name": "random_13",
+   "pass": true,
+   "exit": 0,
+   "minutes": 1.9,
+   "results": "/workspace/walle-sim/data/obstacle_check/route/20261123_173236",
+   "checks": {
+    "run finished": [
+     true,
+     "done"
+    ],
+    "ends within 5 cm of the start": [
+     true,
+     "0.9 cm, heading -2.9 deg"
+    ],
+    "bin_2 whole bin in frame": [
+     true,
+     "bearing to bin -1.1 deg, extent 0.37 wide / 0.62 tall of the half-frame, photo photos/bin_2_step3.jpg"
+    ],
+    "bin_3 whole bin in frame": [
+     true,
+     "bearing to bin +2.6 deg, extent 0.42 wide / 0.60 tall of the half-frame, photo photos/bin_3_step8.jpg"
+    ],
+    "bin_4 whole bin in frame": [
+     true,
+     "bearing to bin +1.7 deg, extent 0.39 wide / 0.62 tall of the half-frame, photo photos/bin_4_step13.jpg"
+    ],
+    "bin_1 whole bin in frame": [
+     true,
+     "bearing to bin -1.3 deg, extent 0.39 wide / 0.63 tall of the half-frame, photo photos/bin_1_step18.jpg"
+    ],
+    "bin_2 centered": [
+     true,
+     "true bearing -1.1 deg, 2 looks, +2.5 deg from the configured heading"
+    ],
+    "bin_3 centered": [
+     true,
+     "true bearing +2.6 deg, 1 looks, -2.0 deg from the configured heading"
+    ],
+    "bin_4 centered": [
+     true,
+     "true bearing +1.7 deg, 1 looks, -1.8 deg from the configured heading"
+    ],
+    "bin_1 centered": [
+     true,
+     "true bearing -1.3 deg, 2 looks, +2.6 deg from the configured heading"
+    ],
+    "bin_2 detections (level)": [
+     true,
+     "bin seen: bin_2, 0 items (0 on top)"
+    ],
+    "bin_2 detections (up)": [
+     true,
+     "bin seen: bin_2, 0 items (0 on top)"
+    ],
+    "bin_3 detections (level)": [
+     true,
+     "bin seen: bin_3, 0 items (0 on top)"
+    ],
+    "bin_3 detections (up)": [
+     true,
+     "bin seen: bin_3, 0 items (0 on top)"
+    ],
+    "bin_4 detections (level)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "bin_4 detections (up)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "bin_1 detections (level)": [
+     true,
+     "bin seen: bin_1, 0 items (0 on top)"
+    ],
+    "bin_1 detections (up)": [
+     true,
+     "bin seen: bin_1, 0 items (0 on top)"
+    ],
+    "detections in the memory store": [
+     true,
+     "0 in walle-app/data/memory/sim.sqlite, 0 expected (0 in detections.json, the two looks' overlap left out)"
+    ],
+    "bin_2 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_3 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_4 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_1 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin checks in the memory store": [
+     true,
+     "4 judged in sim.sqlite, 4 in bin_checks.json"
+    ],
+    "never drove with the camera tilted": [
+     true,
+     "0 motion commands refused while tilted"
+    ],
+    "obstacle found and passed": [
+     true,
+     "wrapper (trash) by the look, detour; truth wrapper upright at 0.30 of side 4"
+    ],
+    "obstacle position within 10 cm": [
+     true,
+     "1.8 cm (from the camera; camera [-0.0005, 0.7186], sonar None, truth [0.0, 0.701])"
+    ],
+    "no collision with the obstacle": [
+     true,
+     "closest 8.2 cm (body vs the wrapper's upright outline)"
+    ],
+    "obstacle in the memory store": [
+     true,
+     "1 current obstacle(s) last seen in this run"
+    ]
+   }
+  },
+  {
+   "name": "random_14",
+   "pass": true,
+   "exit": 0,
+   "minutes": 2.0,
+   "results": "/workspace/walle-sim/data/obstacle_check/route/20261123_173446",
+   "checks": {
+    "run finished": [
+     true,
+     "done"
+    ],
+    "ends within 5 cm of the start": [
+     true,
+     "0.5 cm, heading -2.4 deg"
+    ],
+    "bin_2 whole bin in frame": [
+     true,
+     "bearing to bin +1.9 deg, extent 0.40 wide / 0.61 tall of the half-frame, photo photos/bin_2_step3.jpg"
+    ],
+    "bin_3 whole bin in frame": [
+     true,
+     "bearing to bin +0.6 deg, extent 0.35 wide / 0.60 tall of the half-frame, photo photos/bin_3_step8.jpg"
+    ],
+    "bin_4 whole bin in frame": [
+     true,
+     "bearing to bin +1.3 deg, extent 0.37 wide / 0.62 tall of the half-frame, photo photos/bin_4_step13.jpg"
+    ],
+    "bin_1 whole bin in frame": [
+     true,
+     "bearing to bin +1.2 deg, extent 0.39 wide / 0.63 tall of the half-frame, photo photos/bin_1_step18.jpg"
+    ],
+    "bin_2 centered": [
+     true,
+     "true bearing +1.9 deg, 1 looks, -0.8 deg from the configured heading"
+    ],
+    "bin_3 centered": [
+     true,
+     "true bearing +0.6 deg, 1 looks, -0.8 deg from the configured heading"
+    ],
+    "bin_4 centered": [
+     true,
+     "true bearing +1.3 deg, 2 looks, -2.8 deg from the configured heading"
+    ],
+    "bin_1 centered": [
+     true,
+     "true bearing +1.2 deg, 1 looks, -1.2 deg from the configured heading"
+    ],
+    "bin_2 detections (level)": [
+     true,
+     "bin seen: bin_2, 0 items (0 on top)"
+    ],
+    "bin_2 detections (up)": [
+     true,
+     "bin seen: bin_2, 0 items (0 on top)"
+    ],
+    "bin_3 detections (level)": [
+     true,
+     "bin seen: bin_3, 0 items (0 on top)"
+    ],
+    "bin_3 detections (up)": [
+     true,
+     "bin seen: bin_3, 0 items (0 on top)"
+    ],
+    "bin_4 detections (level)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "bin_4 detections (up)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "bin_1 detections (level)": [
+     true,
+     "bin seen: bin_1, 0 items (0 on top)"
+    ],
+    "bin_1 detections (up)": [
+     true,
+     "bin seen: bin_1, 0 items (0 on top)"
+    ],
+    "detections in the memory store": [
+     true,
+     "0 in walle-app/data/memory/sim.sqlite, 0 expected (0 in detections.json, the two looks' overlap left out)"
+    ],
+    "bin_2 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_3 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_4 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_1 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin checks in the memory store": [
+     true,
+     "4 judged in sim.sqlite, 4 in bin_checks.json"
+    ],
+    "never drove with the camera tilted": [
+     true,
+     "0 motion commands refused while tilted"
+    ],
+    "obstacle found and passed": [
+     true,
+     "wrapper (trash) by the look, detour; truth wrapper upright at 0.38 of side 4"
+    ],
+    "obstacle position within 10 cm": [
+     true,
+     "2.4 cm (from the camera; camera [-0.0004, 0.6417], sonar None, truth [0.0, 0.618])"
+    ],
+    "no collision with the obstacle": [
+     true,
+     "closest 8.0 cm (body vs the wrapper's upright outline)"
+    ],
+    "obstacle in the memory store": [
+     true,
+     "1 current obstacle(s) last seen in this run"
+    ]
+   }
+  },
+  {
+   "name": "random_15",
+   "pass": true,
+   "exit": 0,
+   "minutes": 2.0,
+   "results": "/workspace/walle-sim/data/obstacle_check/route/20261123_173659",
+   "checks": {
+    "run finished": [
+     true,
+     "done"
+    ],
+    "ends within 5 cm of the start": [
+     true,
+     "0.5 cm, heading -0.6 deg"
+    ],
+    "bin_2 whole bin in frame": [
+     true,
+     "bearing to bin +1.9 deg, extent 0.40 wide / 0.62 tall of the half-frame, photo photos/bin_2_step3.jpg"
+    ],
+    "bin_3 whole bin in frame": [
+     true,
+     "bearing to bin +2.0 deg, extent 0.39 wide / 0.60 tall of the half-frame, photo photos/bin_3_step8.jpg"
+    ],
+    "bin_4 whole bin in frame": [
+     true,
+     "bearing to bin -0.0 deg, extent 0.34 wide / 0.61 tall of the half-frame, photo photos/bin_4_step13.jpg"
+    ],
+    "bin_1 whole bin in frame": [
+     true,
+     "bearing to bin +1.2 deg, extent 0.38 wide / 0.63 tall of the half-frame, photo photos/bin_1_step18.jpg"
+    ],
+    "bin_2 centered": [
+     true,
+     "true bearing +1.9 deg, 1 looks, -0.8 deg from the configured heading"
+    ],
+    "bin_3 centered": [
+     true,
+     "true bearing +2.0 deg, 1 looks, -1.4 deg from the configured heading"
+    ],
+    "bin_4 centered": [
+     true,
+     "true bearing -0.0 deg, 1 looks, -0.6 deg from the configured heading"
+    ],
+    "bin_1 centered": [
+     true,
+     "true bearing +1.2 deg, 1 looks, -0.8 deg from the configured heading"
+    ],
+    "bin_2 detections (level)": [
+     true,
+     "bin seen: bin_2, 0 items (0 on top)"
+    ],
+    "bin_2 detections (up)": [
+     true,
+     "bin seen: bin_2, 0 items (0 on top)"
+    ],
+    "bin_3 detections (level)": [
+     true,
+     "bin seen: bin_3, 0 items (0 on top)"
+    ],
+    "bin_3 detections (up)": [
+     true,
+     "bin seen: bin_3, 0 items (0 on top)"
+    ],
+    "bin_4 detections (level)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "bin_4 detections (up)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "bin_1 detections (level)": [
+     true,
+     "bin seen: bin_1, 0 items (0 on top)"
+    ],
+    "bin_1 detections (up)": [
+     true,
+     "bin seen: bin_1, 0 items (0 on top)"
+    ],
+    "detections in the memory store": [
+     true,
+     "0 in walle-app/data/memory/sim.sqlite, 0 expected (0 in detections.json, the two looks' overlap left out)"
+    ],
+    "bin_2 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_3 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_4 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_1 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin checks in the memory store": [
+     true,
+     "4 judged in sim.sqlite, 4 in bin_checks.json"
+    ],
+    "never drove with the camera tilted": [
+     true,
+     "0 motion commands refused while tilted"
+    ],
+    "obstacle found and passed": [
+     true,
+     "paper_cup (trash) by the look, detour; truth paper_cup upright at 0.59 of side 2"
+    ],
+    "obstacle position within 10 cm": [
+     true,
+     "2.6 cm (from the camera; camera [1.0262, 0.5926], sonar None, truth [1.0, 0.591])"
+    ],
+    "no collision with the obstacle": [
+     true,
+     "closest 9.8 cm (body vs the paper_cup's upright outline)"
+    ],
+    "obstacle in the memory store": [
+     true,
+     "1 current obstacle(s) last seen in this run"
+    ]
+   }
+  },
+  {
+   "name": "near",
+   "pass": true,
+   "exit": 0,
+   "minutes": 1.9,
+   "results": "/workspace/walle-sim/data/obstacle_check/route/20261123_173907",
+   "checks": {
+    "run finished": [
+     true,
+     "done"
+    ],
+    "ends within 5 cm of the start": [
+     true,
+     "0.8 cm, heading -1.2 deg"
+    ],
+    "bin_2 whole bin in frame": [
+     true,
+     "bearing to bin -0.9 deg, extent 0.36 wide / 0.62 tall of the half-frame, photo photos/bin_2_step3.jpg"
+    ],
+    "bin_3 whole bin in frame": [
+     true,
+     "bearing to bin +0.0 deg, extent 0.32 wide / 0.60 tall of the half-frame, photo photos/bin_3_step8.jpg"
+    ],
+    "bin_4 whole bin in frame": [
+     true,
+     "bearing to bin -1.5 deg, extent 0.39 wide / 0.61 tall of the half-frame, photo photos/bin_4_step13.jpg"
+    ],
+    "bin_1 whole bin in frame": [
+     true,
+     "bearing to bin -0.6 deg, extent 0.37 wide / 0.63 tall of the half-frame, photo photos/bin_1_step18.jpg"
+    ],
+    "bin_2 centered": [
+     true,
+     "true bearing -0.9 deg, 1 looks, +1.8 deg from the configured heading"
+    ],
+    "bin_3 centered": [
+     true,
+     "true bearing +0.0 deg, 1 looks, -0.8 deg from the configured heading"
+    ],
+    "bin_4 centered": [
+     true,
+     "true bearing -1.5 deg, 1 looks, -0.8 deg from the configured heading"
+    ],
+    "bin_1 centered": [
+     true,
+     "true bearing -0.6 deg, 1 looks, -0.6 deg from the configured heading"
+    ],
+    "bin_2 detections (level)": [
+     true,
+     "bin seen: bin_2, 0 items (0 on top)"
+    ],
+    "bin_2 detections (up)": [
+     true,
+     "bin seen: bin_2, 0 items (0 on top)"
+    ],
+    "bin_3 detections (level)": [
+     true,
+     "bin seen: bin_3, 0 items (0 on top)"
+    ],
+    "bin_3 detections (up)": [
+     true,
+     "bin seen: bin_3, 0 items (0 on top)"
+    ],
+    "bin_4 detections (level)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "bin_4 detections (up)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "bin_1 detections (level)": [
+     true,
+     "bin seen: bin_1, 0 items (0 on top)"
+    ],
+    "bin_1 detections (up)": [
+     true,
+     "bin seen: bin_1, 0 items (0 on top)"
+    ],
+    "detections in the memory store": [
+     true,
+     "0 in walle-app/data/memory/sim.sqlite, 0 expected (0 in detections.json, the two looks' overlap left out)"
+    ],
+    "bin_2 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_3 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_4 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_1 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin checks in the memory store": [
+     true,
+     "4 judged in sim.sqlite, 4 in bin_checks.json"
+    ],
+    "never drove with the camera tilted": [
+     true,
+     "0 motion commands refused while tilted"
+    ],
+    "obstacle found and passed": [
+     true,
+     "can (recycling) by the look, detour; truth can upright at 0.25 of side 3"
+    ],
+    "obstacle position within 10 cm": [
+     true,
+     "4.6 cm (from the camera; camera [0.7325, 1.0427], sonar None, truth [0.75, 1.0])"
+    ],
+    "no collision with the obstacle": [
+     true,
+     "closest 5.2 cm (body vs the can's upright outline)"
+    ],
+    "obstacle in the memory store": [
+     true,
+     "1 current obstacle(s) last seen in this run"
+    ]
+   }
+  },
+  {
+   "name": "far",
+   "pass": true,
+   "exit": 0,
+   "minutes": 1.9,
+   "results": "/workspace/walle-sim/data/obstacle_check/route/20261123_174113",
+   "checks": {
+    "run finished": [
+     true,
+     "done"
+    ],
+    "ends within 5 cm of the start": [
+     true,
+     "0.2 cm, heading +1.4 deg"
+    ],
+    "bin_2 whole bin in frame": [
+     true,
+     "bearing to bin -0.9 deg, extent 0.36 wide / 0.62 tall of the half-frame, photo photos/bin_2_step3.jpg"
+    ],
+    "bin_3 whole bin in frame": [
+     true,
+     "bearing to bin +0.6 deg, extent 0.34 wide / 0.59 tall of the half-frame, photo photos/bin_3_step8.jpg"
+    ],
+    "bin_4 whole bin in frame": [
+     true,
+     "bearing to bin -1.7 deg, extent 0.40 wide / 0.61 tall of the half-frame, photo photos/bin_4_step13.jpg"
+    ],
+    "bin_1 whole bin in frame": [
+     true,
+     "bearing to bin -1.6 deg, extent 0.40 wide / 0.63 tall of the half-frame, photo photos/bin_1_step18.jpg"
+    ],
+    "bin_2 centered": [
+     true,
+     "true bearing -0.9 deg, 2 looks, +2.1 deg from the configured heading"
+    ],
+    "bin_3 centered": [
+     true,
+     "true bearing +0.6 deg, 1 looks, -0.3 deg from the configured heading"
+    ],
+    "bin_4 centered": [
+     true,
+     "true bearing -1.7 deg, 2 looks, +0.4 deg from the configured heading"
+    ],
+    "bin_1 centered": [
+     true,
+     "true bearing -1.6 deg, 1 looks, +1.4 deg from the configured heading"
+    ],
+    "bin_2 detections (level)": [
+     true,
+     "bin seen: bin_2, 0 items (0 on top)"
+    ],
+    "bin_2 detections (up)": [
+     true,
+     "bin seen: bin_2, 0 items (0 on top)"
+    ],
+    "bin_3 detections (level)": [
+     true,
+     "bin seen: bin_3, 0 items (0 on top)"
+    ],
+    "bin_3 detections (up)": [
+     true,
+     "bin seen: bin_3, 0 items (0 on top)"
+    ],
+    "bin_4 detections (level)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "bin_4 detections (up)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "bin_1 detections (level)": [
+     true,
+     "bin seen: bin_1, 0 items (0 on top)"
+    ],
+    "bin_1 detections (up)": [
+     true,
+     "bin seen: bin_1, 0 items (0 on top)"
+    ],
+    "detections in the memory store": [
+     true,
+     "0 in walle-app/data/memory/sim.sqlite, 0 expected (0 in detections.json, the two looks' overlap left out)"
+    ],
+    "bin_2 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_3 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_4 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_1 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin checks in the memory store": [
+     true,
+     "4 judged in sim.sqlite, 4 in bin_checks.json"
+    ],
+    "never drove with the camera tilted": [
+     true,
+     "0 motion commands refused while tilted"
+    ],
+    "obstacle found and passed": [
+     true,
+     "paper_cup (trash) by the relook, detour; truth paper_cup upright at 0.75 of side 2"
+    ],
+    "obstacle position within 10 cm": [
+     true,
+     "2.8 cm (from the camera; camera [1.028, 0.7551], sonar None, truth [1.0, 0.75])"
+    ],
+    "no collision with the obstacle": [
+     true,
+     "closest 2.0 cm (body vs the paper_cup's upright outline)"
+    ],
+    "obstacle in the memory store": [
+     true,
+     "1 current obstacle(s) last seen in this run"
+    ]
+   }
+  },
+  {
+   "name": "lying",
+   "pass": true,
+   "exit": 0,
+   "minutes": 1.9,
+   "results": "/workspace/walle-sim/data/obstacle_check/route/20261123_174321",
+   "checks": {
+    "run finished": [
+     true,
+     "done"
+    ],
+    "ends within 5 cm of the start": [
+     true,
+     "0.8 cm, heading -0.9 deg"
+    ],
+    "bin_2 whole bin in frame": [
+     true,
+     "bearing to bin +1.8 deg, extent 0.40 wide / 0.62 tall of the half-frame, photo photos/bin_2_step3.jpg"
+    ],
+    "bin_3 whole bin in frame": [
+     true,
+     "bearing to bin +1.1 deg, extent 0.37 wide / 0.60 tall of the half-frame, photo photos/bin_3_step8.jpg"
+    ],
+    "bin_4 whole bin in frame": [
+     true,
+     "bearing to bin +1.7 deg, extent 0.39 wide / 0.61 tall of the half-frame, photo photos/bin_4_step13.jpg"
+    ],
+    "bin_1 whole bin in frame": [
+     true,
+     "bearing to bin +1.5 deg, extent 0.39 wide / 0.63 tall of the half-frame, photo photos/bin_1_step18.jpg"
+    ],
+    "bin_2 centered": [
+     true,
+     "true bearing +1.8 deg, 1 looks, -0.8 deg from the configured heading"
+    ],
+    "bin_3 centered": [
+     true,
+     "true bearing +1.1 deg, 1 looks, -0.7 deg from the configured heading"
+    ],
+    "bin_4 centered": [
+     true,
+     "true bearing +1.7 deg, 1 looks, -2.3 deg from the configured heading"
+    ],
+    "bin_1 centered": [
+     true,
+     "true bearing +1.5 deg, 1 looks, -0.9 deg from the configured heading"
+    ],
+    "bin_2 detections (level)": [
+     true,
+     "bin seen: bin_2, 0 items (0 on top)"
+    ],
+    "bin_2 detections (up)": [
+     true,
+     "bin seen: bin_2, 0 items (0 on top)"
+    ],
+    "bin_3 detections (level)": [
+     true,
+     "bin seen: bin_3, 0 items (0 on top)"
+    ],
+    "bin_3 detections (up)": [
+     true,
+     "bin seen: bin_3, 0 items (0 on top)"
+    ],
+    "bin_4 detections (level)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "bin_4 detections (up)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "bin_1 detections (level)": [
+     true,
+     "bin seen: bin_1, 0 items (0 on top)"
+    ],
+    "bin_1 detections (up)": [
+     true,
+     "bin seen: bin_1, 0 items (0 on top)"
+    ],
+    "detections in the memory store": [
+     true,
+     "0 in walle-app/data/memory/sim.sqlite, 0 expected (0 in detections.json, the two looks' overlap left out)"
+    ],
+    "bin_2 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_3 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_4 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_1 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin checks in the memory store": [
+     true,
+     "4 judged in sim.sqlite, 4 in bin_checks.json"
+    ],
+    "never drove with the camera tilted": [
+     true,
+     "0 motion commands refused while tilted"
+    ],
+    "obstacle found and passed": [
+     true,
+     "plastic_bottle (recycling) by the look, detour; truth plastic_bottle lying at 0.50 of side 4"
+    ],
+    "obstacle position within 10 cm": [
+     true,
+     "9.1 cm (from the camera; camera [-0.0045, 0.5907], sonar None, truth [0.0, 0.5])"
+    ],
+    "no collision with the obstacle": [
+     true,
+     "closest 7.7 cm (body vs the plastic_bottle's lying outline)"
+    ],
+    "obstacle in the memory store": [
+     true,
+     "1 current obstacle(s) last seen in this run"
+    ]
+   }
+  },
+  {
+   "name": "sonar_dead",
+   "pass": true,
+   "exit": 0,
+   "minutes": 1.9,
+   "results": "/workspace/walle-sim/data/obstacle_check/route/20261123_174531",
+   "checks": {
+    "run finished": [
+     true,
+     "done"
+    ],
+    "ends within 5 cm of the start": [
+     true,
+     "0.6 cm, heading +2.5 deg"
+    ],
+    "bin_2 whole bin in frame": [
+     true,
+     "bearing to bin -0.9 deg, extent 0.36 wide / 0.62 tall of the half-frame, photo photos/bin_2_step3.jpg"
+    ],
+    "bin_3 whole bin in frame": [
+     true,
+     "bearing to bin -2.5 deg, extent 0.41 wide / 0.60 tall of the half-frame, photo photos/bin_3_step8.jpg"
+    ],
+    "bin_4 whole bin in frame": [
+     true,
+     "bearing to bin +0.2 deg, extent 0.33 wide / 0.61 tall of the half-frame, photo photos/bin_4_step13.jpg"
+    ],
+    "bin_1 whole bin in frame": [
+     true,
+     "bearing to bin -2.2 deg, extent 0.42 wide / 0.64 tall of the half-frame, photo photos/bin_1_step18.jpg"
+    ],
+    "bin_2 centered": [
+     true,
+     "true bearing -0.9 deg, 2 looks, +2.1 deg from the configured heading"
+    ],
+    "bin_3 centered": [
+     true,
+     "true bearing -2.5 deg, 1 looks, +2.6 deg from the configured heading"
+    ],
+    "bin_4 centered": [
+     true,
+     "true bearing +0.2 deg, 1 looks, -1.0 deg from the configured heading"
+    ],
+    "bin_1 centered": [
+     true,
+     "true bearing -2.2 deg, 1 looks, +2.5 deg from the configured heading"
+    ],
+    "bin_2 detections (level)": [
+     true,
+     "bin seen: bin_2, 0 items (0 on top)"
+    ],
+    "bin_2 detections (up)": [
+     true,
+     "bin seen: bin_2, 0 items (0 on top)"
+    ],
+    "bin_3 detections (level)": [
+     true,
+     "bin seen: bin_3, 0 items (0 on top)"
+    ],
+    "bin_3 detections (up)": [
+     true,
+     "bin seen: bin_3, 0 items (0 on top)"
+    ],
+    "bin_4 detections (level)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "bin_4 detections (up)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "bin_1 detections (level)": [
+     true,
+     "bin seen: bin_1, 0 items (0 on top)"
+    ],
+    "bin_1 detections (up)": [
+     true,
+     "bin seen: bin_1, 0 items (0 on top)"
+    ],
+    "detections in the memory store": [
+     true,
+     "0 in walle-app/data/memory/sim.sqlite, 0 expected (0 in detections.json, the two looks' overlap left out)"
+    ],
+    "bin_2 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_3 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_4 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_1 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin checks in the memory store": [
+     true,
+     "4 judged in sim.sqlite, 4 in bin_checks.json"
+    ],
+    "never drove with the camera tilted": [
+     true,
+     "0 motion commands refused while tilted"
+    ],
+    "obstacle found and passed": [
+     true,
+     "can (recycling) by the look, detour; truth can upright at 0.42 of side 4"
+    ],
+    "obstacle position within 10 cm": [
+     true,
+     "2.7 cm (from the camera; camera [-0.002, 0.6042], sonar None, truth [0.0, 0.577])"
+    ],
+    "no collision with the obstacle": [
+     true,
+     "closest 7.9 cm (body vs the can's upright outline)"
+    ],
+    "obstacle in the memory store": [
+     true,
+     "1 current obstacle(s) last seen in this run"
+    ]
+   }
+  },
+  {
+   "name": "camera_miss",
+   "pass": false,
+   "exit": 1,
+   "minutes": 1.3,
+   "results": "/workspace/walle-sim/data/obstacle_check/route/20261123_174746",
+   "checks": {
+    "run finished": [
+     false,
+     "blocked (blocked on side 3 by the unknown at 0.79 m: object 0.11 m from the corner: no room to turn after it)"
+    ],
+    "ends within 5 cm of the start": [
+     false,
+     "118.4 cm, heading -179.5 deg"
+    ],
+    "bin_2 whole bin in frame": [
+     true,
+     "bearing to bin -1.0 deg, extent 0.36 wide / 0.62 tall of the half-frame, photo photos/bin_2_step3.jpg"
+    ],
+    "bin_3 whole bin in frame": [
+     true,
+     "bearing to bin +2.3 deg, extent 0.40 wide / 0.60 tall of the half-frame, photo photos/bin_3_step8.jpg"
+    ],
+    "bin_2 centered": [
+     true,
+     "true bearing -1.0 deg, 2 looks, +2.1 deg from the configured heading"
+    ],
+    "bin_3 centered": [
+     true,
+     "true bearing +2.3 deg, 1 looks, -2.3 deg from the configured heading"
+    ],
+    "bin_2 detections (level)": [
+     true,
+     "bin seen: bin_2, 0 items (0 on top)"
+    ],
+    "bin_2 detections (up)": [
+     true,
+     "bin seen: bin_2, 0 items (0 on top)"
+    ],
+    "bin_3 detections (level)": [
+     true,
+     "bin seen: bin_3, 0 items (0 on top)"
+    ],
+    "bin_3 detections (up)": [
+     true,
+     "bin seen: bin_3, 0 items (0 on top)"
+    ],
+    "detections in the memory store": [
+     true,
+     "0 in walle-app/data/memory/sim.sqlite, 0 expected (0 in detections.json, the two looks' overlap left out)"
+    ],
+    "bin_2 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin_3 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin checks in the memory store": [
+     true,
+     "2 judged in sim.sqlite, 2 in bin_checks.json"
+    ],
+    "never drove with the camera tilted": [
+     true,
+     "0 motion commands refused while tilted"
+    ],
+    "obstacle found and passed": [
+     false,
+     "unknown (unknown) by the sonar, blocked; truth wrapper upright at 0.74 of side 3"
+    ],
+    "obstacle position within 10 cm": [
+     true,
+     "5.5 cm (from the sonar; camera None, sonar [0.2091, 0.9987], truth [0.264, 1.0])"
+    ],
+    "no collision with the obstacle": [
+     true,
+     "closest 29.8 cm (body vs the wrapper's upright outline)"
+    ],
+    "bin_1 stop": [
+     false,
+     "the robot never faced it"
+    ],
+    "bin_4 stop": [
+     false,
+     "the robot never faced it"
+    ]
+   }
+  },
+  {
+   "name": "cw4_mid",
+   "pass": true,
+   "exit": 0,
+   "minutes": 1.4,
+   "results": "/workspace/walle-sim/data/obstacle_check/route/20261123_174913",
+   "checks": {
+    "run finished": [
+     true,
+     "done"
+    ],
+    "ends within 5 cm of the start": [
+     true,
+     "0.5 cm, heading +3.0 deg"
+    ],
+    "bin_4 whole bin in frame": [
+     true,
+     "bearing to bin -1.0 deg, extent 0.38 wide / 0.62 tall of the half-frame, photo photos/bin_4_step4.jpg"
+    ],
+    "bin_4 centered": [
+     true,
+     "true bearing -1.0 deg, 1 looks, -2.1 deg from the configured heading"
+    ],
+    "bin_4 detections (level)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "bin_4 detections (up)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "detections in the memory store": [
+     true,
+     "0 in walle-app/data/memory/sim.sqlite, 0 expected (0 in detections.json, the two looks' overlap left out)"
+    ],
+    "bin_4 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin checks in the memory store": [
+     true,
+     "1 judged in sim.sqlite, 1 in bin_checks.json"
+    ],
+    "never drove with the camera tilted": [
+     true,
+     "0 motion commands refused while tilted"
+    ],
+    "obstacle found and passed (every leg)": [
+     true,
+     "can by the look, detour (cw), can by the look, detour (ccw)"
+    ],
+    "obstacle position within 10 cm": [
+     true,
+     "0.5 cm (from the camera; camera [0.0038, 0.3716], sonar None, truth [0.0, 0.369])"
+    ],
+    "no collision with the obstacle": [
+     true,
+     "closest 7.6 cm (body vs the can's upright outline)"
+    ],
+    "obstacle in the memory store": [
+     true,
+     "1 current obstacle(s) last seen in this run"
+    ],
+    "run kind trip": [
+     true,
+     "kind trip, trip_bin 4, sides driven [4, 4]"
+    ]
+   }
+  },
+  {
+   "name": "cw4_near",
+   "pass": true,
+   "exit": 0,
+   "minutes": 1.4,
+   "results": "/workspace/walle-sim/data/obstacle_check/route/20261123_175050",
+   "checks": {
+    "run finished": [
+     true,
+     "done"
+    ],
+    "ends within 5 cm of the start": [
+     true,
+     "0.5 cm, heading +1.6 deg"
+    ],
+    "bin_4 whole bin in frame": [
+     true,
+     "bearing to bin -1.2 deg, extent 0.38 wide / 0.61 tall of the half-frame, photo photos/bin_4_step4.jpg"
+    ],
+    "bin_4 centered": [
+     true,
+     "true bearing -1.2 deg, 1 looks, +0.3 deg from the configured heading"
+    ],
+    "bin_4 detections (level)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "bin_4 detections (up)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "detections in the memory store": [
+     true,
+     "0 in walle-app/data/memory/sim.sqlite, 0 expected (0 in detections.json, the two looks' overlap left out)"
+    ],
+    "bin_4 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin checks in the memory store": [
+     true,
+     "1 judged in sim.sqlite, 1 in bin_checks.json"
+    ],
+    "never drove with the camera tilted": [
+     true,
+     "0 motion commands refused while tilted"
+    ],
+    "obstacle found and passed (every leg)": [
+     true,
+     "paper_cup by the look, detour (cw), paper_cup by the look, detour (ccw)"
+    ],
+    "obstacle position within 10 cm": [
+     true,
+     "0.4 cm (from the camera; camera [0.0029, 0.297], sonar None, truth [0.0, 0.295])"
+    ],
+    "no collision with the obstacle": [
+     true,
+     "closest 7.4 cm (body vs the paper_cup's upright outline)"
+    ],
+    "obstacle in the memory store": [
+     true,
+     "1 current obstacle(s) last seen in this run"
+    ],
+    "run kind trip": [
+     true,
+     "kind trip, trip_bin 4, sides driven [4, 4]"
+    ]
+   }
+  },
+  {
+   "name": "cw4_far",
+   "pass": true,
+   "exit": 0,
+   "minutes": 1.4,
+   "results": "/workspace/walle-sim/data/obstacle_check/route/20261123_175229",
+   "checks": {
+    "run finished": [
+     true,
+     "done"
+    ],
+    "ends within 5 cm of the start": [
+     true,
+     "0.7 cm, heading +0.5 deg"
+    ],
+    "bin_4 whole bin in frame": [
+     true,
+     "bearing to bin -0.7 deg, extent 0.36 wide / 0.61 tall of the half-frame, photo photos/bin_4_step4.jpg"
+    ],
+    "bin_4 centered": [
+     true,
+     "true bearing -0.7 deg, 2 looks, -0.8 deg from the configured heading"
+    ],
+    "bin_4 detections (level)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "bin_4 detections (up)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "detections in the memory store": [
+     true,
+     "0 in walle-app/data/memory/sim.sqlite, 0 expected (0 in detections.json, the two looks' overlap left out)"
+    ],
+    "bin_4 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin checks in the memory store": [
+     true,
+     "1 judged in sim.sqlite, 1 in bin_checks.json"
+    ],
+    "never drove with the camera tilted": [
+     true,
+     "0 motion commands refused while tilted"
+    ],
+    "obstacle found and passed (every leg)": [
+     true,
+     "paper_cup by the look, detour (cw), paper_cup by the look, detour (ccw)"
+    ],
+    "obstacle position within 10 cm": [
+     true,
+     "0.2 cm (from the camera; camera [0.0012, 0.6412], sonar None, truth [0.0, 0.64])"
+    ],
+    "no collision with the obstacle": [
+     true,
+     "closest 7.6 cm (body vs the paper_cup's upright outline)"
+    ],
+    "obstacle in the memory store": [
+     true,
+     "1 current obstacle(s) last seen in this run"
+    ],
+    "run kind trip": [
+     true,
+     "kind trip, trip_bin 4, sides driven [4, 4]"
+    ]
+   }
+  },
+  {
+   "name": "cw4_lying",
+   "pass": true,
+   "exit": 0,
+   "minutes": 1.5,
+   "results": "/workspace/walle-sim/data/obstacle_check/route/20261123_175412",
+   "checks": {
+    "run finished": [
+     true,
+     "done"
+    ],
+    "ends within 5 cm of the start": [
+     true,
+     "0.9 cm, heading +0.2 deg"
+    ],
+    "bin_4 whole bin in frame": [
+     true,
+     "bearing to bin +1.5 deg, extent 0.38 wide / 0.62 tall of the half-frame, photo photos/bin_4_step4.jpg"
+    ],
+    "bin_4 centered": [
+     true,
+     "true bearing +1.5 deg, 1 looks, -2.8 deg from the configured heading"
+    ],
+    "bin_4 detections (level)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "bin_4 detections (up)": [
+     true,
+     "bin seen: bin_4, 0 items (0 on top)"
+    ],
+    "detections in the memory store": [
+     true,
+     "0 in walle-app/data/memory/sim.sqlite, 0 expected (0 in detections.json, the two looks' overlap left out)"
+    ],
+    "bin_4 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin checks in the memory store": [
+     true,
+     "1 judged in sim.sqlite, 1 in bin_checks.json"
+    ],
+    "never drove with the camera tilted": [
+     true,
+     "0 motion commands refused while tilted"
+    ],
+    "obstacle found and passed (every leg)": [
+     true,
+     "plastic_bottle by the look, detour (cw), plastic_bottle by the look, detour (ccw)"
+    ],
+    "obstacle position within 10 cm": [
+     true,
+     "6.8 cm (from the camera; camera [0.0012, 0.4321], sonar None, truth [0.0, 0.5])"
+    ],
+    "no collision with the obstacle": [
+     true,
+     "closest 7.4 cm (body vs the plastic_bottle's lying outline)"
+    ],
+    "obstacle in the memory store": [
+     true,
+     "2 current obstacle(s) last seen in this run"
+    ],
+    "run kind trip": [
+     true,
+     "kind trip, trip_bin 4, sides driven [4, 4]"
+    ]
+   }
+  },
+  {
+   "name": "cw1_back",
+   "pass": true,
+   "exit": 0,
+   "minutes": 1.4,
+   "results": "/workspace/walle-sim/data/obstacle_check/route/20261123_175550",
+   "checks": {
+    "run finished": [
+     true,
+     "done"
+    ],
+    "ends within 5 cm of the start": [
+     true,
+     "0.1 cm, heading +0.8 deg"
+    ],
+    "bin_2 whole bin in frame": [
+     true,
+     "bearing to bin +0.8 deg, extent 0.36 wide / 0.61 tall of the half-frame, photo photos/bin_2_step3.jpg"
+    ],
+    "bin_2 centered": [
+     true,
+     "true bearing +0.8 deg, 2 looks, +0.3 deg from the configured heading"
+    ],
+    "bin_2 detections (level)": [
+     true,
+     "bin seen: bin_2, 0 items (0 on top)"
+    ],
+    "bin_2 detections (up)": [
+     true,
+     "bin seen: bin_2, 0 items (0 on top)"
+    ],
+    "detections in the memory store": [
+     true,
+     "0 in walle-app/data/memory/sim.sqlite, 0 expected (0 in detections.json, the two looks' overlap left out)"
+    ],
+    "bin_2 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin checks in the memory store": [
+     true,
+     "1 judged in sim.sqlite, 1 in bin_checks.json"
+    ],
+    "never drove with the camera tilted": [
+     true,
+     "0 motion commands refused while tilted"
+    ],
+    "obstacle found and passed (every leg)": [
+     true,
+     "plastic_bottle by the look, detour (ccw), plastic_bottle by the look, detour (cw)"
+    ],
+    "obstacle position within 10 cm": [
+     true,
+     "0.6 cm (from the camera; camera [0.3325, -0.0004], sonar None, truth [0.327, 0.0])"
+    ],
+    "no collision with the obstacle": [
+     true,
+     "closest 7.8 cm (body vs the plastic_bottle's upright outline)"
+    ],
+    "obstacle in the memory store": [
+     true,
+     "1 current obstacle(s) last seen in this run"
+    ],
+    "run kind trip": [
+     true,
+     "kind trip, trip_bin 2, sides driven [1, 1]"
+    ]
+   }
+  },
+  {
+   "name": "cw2_back",
+   "pass": true,
+   "exit": 0,
+   "minutes": 1.8,
+   "results": "/workspace/walle-sim/data/obstacle_check/route/20261123_175729",
+   "checks": {
+    "run finished": [
+     true,
+     "done"
+    ],
+    "ends within 5 cm of the start": [
+     true,
+     "2.0 cm, heading -0.8 deg"
+    ],
+    "bin_3 whole bin in frame": [
+     true,
+     "bearing to bin -0.8 deg, extent 0.35 wide / 0.60 tall of the half-frame, photo photos/bin_3_step6.jpg"
+    ],
+    "bin_3 centered": [
+     true,
+     "true bearing -0.8 deg, 1 looks, +0.9 deg from the configured heading"
+    ],
+    "bin_3 detections (level)": [
+     true,
+     "bin seen: bin_3, 0 items (0 on top)"
+    ],
+    "bin_3 detections (up)": [
+     true,
+     "bin seen: bin_3, 0 items (0 on top)"
+    ],
+    "detections in the memory store": [
+     true,
+     "0 in walle-app/data/memory/sim.sqlite, 0 expected (0 in detections.json, the two looks' overlap left out)"
+    ],
+    "bin_3 bin check": [
+     true,
+     "tilt: clean (want clean), level 0 (want 0), on top 0/0, litter 0 (want 0; 0 seen in the level photo)"
+    ],
+    "bin checks in the memory store": [
+     true,
+     "1 judged in sim.sqlite, 1 in bin_checks.json"
+    ],
+    "never drove with the camera tilted": [
+     true,
+     "0 motion commands refused while tilted"
+    ],
+    "obstacle found and passed (every leg)": [
+     true,
+     "can by the look, detour (ccw), can by the look, detour (cw)"
+    ],
+    "obstacle position within 10 cm": [
+     true,
+     "3.1 cm (from the camera; camera [1.0312, 0.4936], sonar None, truth [1.0, 0.492])"
+    ],
+    "no collision with the obstacle": [
+     true,
+     "closest 10.3 cm (body vs the can's upright outline)"
+    ],
+    "obstacle in the memory store": [
+     true,
+     "1 current obstacle(s) last seen in this run"
+    ],
+    "run kind trip": [
+     true,
+     "kind trip, trip_bin 3, sides driven [1, 2, 2, 1]"
+    ]
+   }
+  }
+ ],
+ "need": 9,
+ "need_cw": "all",
+ "tol_cm": 10.0
+}

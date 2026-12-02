@@ -1,0 +1,448 @@
+{
+  "profile": "plastic_pid",
+  "rtf": 1.0010193626485482,
+  "laps": 1,
+  "trip_bin": 4,
+  "tolerance_cm": 5.0,
+  "pass": true,
+  "checks": [
+    {
+      "name": "run finished",
+      "ok": true,
+      "detail": "done"
+    },
+    {
+      "name": "ends within 5 cm of the start",
+      "ok": true,
+      "detail": "0.2 cm, heading +1.1 deg"
+    },
+    {
+      "name": "bin_4 whole bin in frame",
+      "ok": true,
+      "detail": "bearing to bin +0.3 deg, extent 0.34 wide / 0.61 tall of the half-frame, photo photos/bin_4_step4.jpg"
+    },
+    {
+      "name": "bin_4 centered",
+      "ok": true,
+      "detail": "true bearing +0.3 deg, 1 looks, -1.1 deg from the configured heading"
+    },
+    {
+      "name": "bin_4 detections (level)",
+      "ok": true,
+      "detail": "bin seen: bin_4, 6 items (0 on top), ground position error max 7.6 cm"
+    },
+    {
+      "name": "bin_4 detections (up)",
+      "ok": true,
+      "detail": "bin seen: bin_4, 6 items (0 on top)"
+    },
+    {
+      "name": "detections in the memory store",
+      "ok": true,
+      "detail": "6 in walle-app/data/memory/sim.sqlite, 6 expected (12 in detections.json, the two looks' overlap left out)"
+    },
+    {
+      "name": "bin_4 bin check",
+      "ok": true,
+      "detail": "tilt: litter (want litter), level 0 (want 0), on top 0/0, litter 6 (want 6; 6 seen in the level photo)"
+    },
+    {
+      "name": "bin checks in the memory store",
+      "ok": true,
+      "detail": "1 judged in sim.sqlite, 1 in bin_checks.json"
+    },
+    {
+      "name": "never drove with the camera tilted",
+      "ok": true,
+      "detail": "0 motion commands refused while tilted"
+    },
+    {
+      "name": "run kind trip",
+      "ok": true,
+      "detail": "kind trip, trip_bin 4, sides driven [4, 4]"
+    }
+  ],
+  "corners": [
+    {
+      "corner": 4,
+      "true_error_cm": 2.35,
+      "true_heading_deg": 90.32
+    },
+    {
+      "corner": 1,
+      "true_error_cm": 0.2,
+      "true_heading_deg": -89.48
+    }
+  ],
+  "summary": {
+    "run_id": "20261123_172618",
+    "scenario": "bincheck",
+    "kind": "trip",
+    "laps": null,
+    "bins": [
+      "bin_4"
+    ],
+    "config": {
+      "feedback_topic": "/odometry/filtered",
+      "command_rate_hz": 20,
+      "status_topic": "/walle/route/status",
+      "laps": 1,
+      "dwell_s": 5.0,
+      "face_bins": true,
+      "side": {
+        "min_speed_mps": 0.08,
+        "max_speed_mps": 0.15,
+        "speed_gain": 1.5,
+        "tolerance_m": 0.005,
+        "cross_track_gain": 4.0,
+        "max_correction_deg": 20.0,
+        "heading_gain": 2.0,
+        "max_turn_rps": 0.5,
+        "timeout_s": 30.0,
+        "correct_tol_m": 0.015,
+        "max_corrections": 2
+      },
+      "turn": {
+        "min_rate_rps": 1.0,
+        "max_rate_rps": 1.5,
+        "tolerance_deg": 1.0,
+        "correct_tol_deg": 3.0,
+        "max_corrections": 3,
+        "settle_s": 0.3,
+        "pulse": {
+          "rate_rps": 1.5,
+          "gain_dps": 110.0,
+          "dead_s": 0.04,
+          "min_s": 0.06,
+          "max_s": 0.3,
+          "adapt_gain": 0.5
+        },
+        "pulse_max_deg": 20.0
+      },
+      "sensor_guard": {
+        "enabled": true,
+        "max_age_s": 0.4,
+        "resume_after_s": 0.6,
+        "give_up_s": 20.0,
+        "pulse_outlier": 2.5,
+        "restart_counts": 20000,
+        "restart_settle_s": 2.0,
+        "jump": {
+          "enabled": true,
+          "window_s": 0.25,
+          "max_extra_m": 0.05,
+          "max_extra_deg": 20.0
+        }
+      },
+      "coast": {
+        "side_s": 0.2,
+        "turn_s": 0.15,
+        "adapt": true,
+        "adapt_gain": 0.5,
+        "max_s": 0.5
+      },
+      "zero_velocity": {
+        "enabled": true,
+        "estimate_bias": true,
+        "start_hold_s": 10.0,
+        "max_move_m": 0.002,
+        "max_turn_deg": 0.2
+      },
+      "log_rate_hz": 10,
+      "camera_url": "http://localhost:8080/capture",
+      "camera_timeout_s": 5.0,
+      "camera_tries": 3,
+      "camera_retry_gap_s": 3.0,
+      "results_dir": "results/route",
+      "detect": true,
+      "center_bins": true,
+      "bin_check": true,
+      "obstacle": {
+        "enabled": true,
+        "look_tilt_deg": -15.0,
+        "sensor_forward_m": 0.125,
+        "trigger_m": 0.35,
+        "confirm_pings": 3,
+        "leg_end_slack_m": 0.0,
+        "min_size_m": 0.04,
+        "trust_range_m": 0.7,
+        "relook_at_m": 0.6,
+        "max_relooks": 3,
+        "min_radius_m": 0.03,
+        "max_box_radius_m": 0.15,
+        "default_radius_m": 0.1,
+        "max_radius_m": 0.2,
+        "assumed_depth_m": 0.25,
+        "uncertainty_m": 0.03,
+        "max_offset_m": 0.5,
+        "max_back_past_corner_m": 0.0,
+        "leg_min_m": 0.01,
+        "merge_m": 0.15,
+        "max_hits_per_side": 6,
+        "sim": {
+          "sensor_forward_m": 0.07
+        }
+      }
+    },
+    "coast_end_s": {
+      "side": 0.208,
+      "turn": 0.149
+    },
+    "corrections": 1,
+    "pulse_gain_end_dps": 128.2,
+    "centering_turn_scale_end": 1.0,
+    "pulses": [
+      {
+        "err_deg": -3.43,
+        "duration_s": 0.071,
+        "moved_deg": 4.57,
+        "err_after_deg": 1.14,
+        "gain_dps": 110.0
+      }
+    ],
+    "sensor_gaps": [],
+    "sensor_guard_waits": [],
+    "estimate_repairs": [],
+    "zero_velocity_heading_deg": 0.062,
+    "gyro_bias_dps": 0.0043,
+    "holds": [
+      {
+        "seconds": 10.01,
+        "raw_drift_deg": 0.003,
+        "bias_dps": 0.0003
+      },
+      {
+        "seconds": 5.0,
+        "raw_drift_deg": 0.061,
+        "bias_dps": 0.0043
+      }
+    ],
+    "pico_restarts_s": [],
+    "estimate_jumps": [],
+    "tilt_moves": [
+      {
+        "deg": 0.0,
+        "us": 1500,
+        "seconds": 0.0
+      },
+      {
+        "deg": -10.0,
+        "us": 1400,
+        "seconds": 0.11
+      },
+      {
+        "deg": 0.0,
+        "us": 1500,
+        "seconds": 0.11
+      },
+      {
+        "deg": 15.0,
+        "us": 1650,
+        "seconds": 0.15
+      },
+      {
+        "deg": 0.0,
+        "us": 1500,
+        "seconds": 0.17
+      },
+      {
+        "deg": 0.0,
+        "us": 1500,
+        "seconds": 0.0
+      },
+      {
+        "deg": -10.0,
+        "us": 1400,
+        "seconds": 0.11
+      },
+      {
+        "deg": 0.0,
+        "us": 1500,
+        "seconds": 0.08
+      }
+    ],
+    "tilt_guard": [],
+    "obstacles": [],
+    "sides_done": [
+      4,
+      4
+    ],
+    "trip_bin": 4,
+    "started_utc": "2026-11-23T17:26:18+00:00",
+    "ended_utc": "2026-11-23T17:27:04+00:00",
+    "status": "done",
+    "reason": null,
+    "source": "sim",
+    "distance_m": 2.004,
+    "start": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "end_poses": {
+      "odom": [
+        -0.0017,
+        -0.0005,
+        1.3
+      ],
+      "wheel": [
+        0.1426,
+        0.0204,
+        18.0
+      ],
+      "ground_truth": [
+        -0.0025,
+        -0.0,
+        1.15
+      ]
+    },
+    "end_errors": {
+      "odom": {
+        "position_m": 0.0018,
+        "dx_m": -0.0017,
+        "dy_m": -0.0005,
+        "heading_deg": 1.3
+      },
+      "wheel": {
+        "position_m": 0.1441,
+        "dx_m": 0.1426,
+        "dy_m": 0.0204,
+        "heading_deg": 18.0
+      },
+      "ground_truth": {
+        "position_m": 0.0025,
+        "dx_m": -0.0025,
+        "dy_m": -0.0,
+        "heading_deg": 1.15
+      }
+    },
+    "events": [
+      {
+        "step": 2,
+        "event": "arrived",
+        "t_utc": "2026-11-23T17:26:43+00:00",
+        "corner": 4,
+        "target": [
+          0.0,
+          1.0
+        ],
+        "poses": {
+          "odom": [
+            0.0009,
+            1.0004,
+            90.39
+          ],
+          "wheel": [
+            -0.0707,
+            0.9986,
+            96.48
+          ],
+          "ground_truth": [
+            0.0025,
+            0.9766,
+            90.32
+          ]
+        },
+        "distance_m": 1.001,
+        "coast_side_s": 0.203,
+        "coast_turn_s": 0.136,
+        "corrections": 0,
+        "true_error_m": 0.0235
+      },
+      {
+        "step": 3,
+        "event": "facing_bin",
+        "t_utc": "2026-11-23T17:26:45+00:00",
+        "corner": 4,
+        "bin": "bin_4",
+        "target_heading_deg": 135.0,
+        "poses": {
+          "odom": [
+            0.0011,
+            1.0003,
+            133.87
+          ],
+          "wheel": [
+            -0.0706,
+            0.9984,
+            141.02
+          ],
+          "ground_truth": [
+            0.0027,
+            0.9762,
+            133.75
+          ]
+        },
+        "est_heading_error_deg": -1.13,
+        "true_bearing_error_deg": 0.3,
+        "centering": {
+          "centered": true,
+          "looks": [
+            {
+              "photo": "photos/bin_4_step3_c0.jpg",
+              "seconds": 0.001,
+              "expected_bearing_deg": 1.3,
+              "bin_bearing_deg": 0.24,
+              "bin_conf": 1.0,
+              "heading_deg": 133.87
+            }
+          ],
+          "turn_scale_start": 1.0,
+          "turn_scale_end": 1.0,
+          "offset_from_config_deg": -1.13
+        },
+        "photo": "photos/bin_4_step4.jpg",
+        "photo_tries": 1,
+        "held_heading_drift_deg": 0.059,
+        "detected": {
+          "items": 6,
+          "on_bin": 0,
+          "around_bin": 6,
+          "bin_found": true,
+          "rim_visible": true
+        },
+        "bin_check": {
+          "method": "tilt",
+          "outcome": "litter",
+          "overflow_level": 0,
+          "on_top_count": 0,
+          "litter_count": 6
+        },
+        "in_frame_h": 0.339,
+        "in_frame_v": 0.612
+      },
+      {
+        "step": 7,
+        "event": "arrived",
+        "t_utc": "2026-11-23T17:27:01+00:00",
+        "corner": 1,
+        "target": [
+          0.0,
+          0.0
+        ],
+        "poses": {
+          "odom": [
+            -0.0011,
+            -0.0006,
+            -89.37
+          ],
+          "wheel": [
+            0.1429,
+            0.0201,
+            -74.91
+          ],
+          "ground_truth": [
+            -0.0019,
+            -0.0007,
+            -89.48
+          ]
+        },
+        "distance_m": 2.004,
+        "coast_side_s": 0.208,
+        "coast_turn_s": 0.142,
+        "corrections": 1,
+        "true_error_m": 0.002
+      }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+ "results": [
+  {
+   "name": "history: Historically, what objects have you seen #1",
+   "pass": true,
+   "seconds": 24.8,
+   "calls": [
+    "most_seen_objects"
+   ],
+   "missing": [],
+   "invented": [],
+   "answer": "Based on my memory store, here are the objects I've seen most often:\n\n1. **Milk jug** (recycling) - 9 times seen, last seen on 2026-11-20 at 04:10 UTC\n2. **Can** (recycling) - 6 times seen, last seen on 2026-11-20 at 04:05 UTC  \n3. **Paper towel** (trash) - 4 times seen, last seen on 2026-11-20 at 03:15 UTC\n4. **Foil** (trash) - 3 times seen, last seen on 2026-11-20 at 02:10 UTC\n5. **Coffee can** (trash) - 2 times seen, last seen on 2026-11-20 at 04:12 UTC\n\nNote that the \"times_seen\" counts sightings in photos, not distinct objects - an item left in place is counted again on every run that sees it. Also, labels come from a small camera model and can be wrong (a plastic bag was once read as a paper bag).\n(Source: the simulator's memory store, 5 runs, last run 2026-11-20 04:00 UTC.)"
+  },
+  {
+   "name": "history: Historically, what objects have you seen #2",
+   "pass": true,
+   "seconds": 15.2,
+   "calls": [
+    "most_seen_objects"
+   ],
+   "missing": [],
+   "invented": [],
+   "answer": "Based on my memory store, here are the objects I've seen most often:\n\n1. **Milk jug** (recycling) - 9 times seen, last seen on 2026-11-20 at 04:10 UTC\n2. **Can** (recycling) - 6 times seen, last seen on 2026-11-20 at 04:05 UTC  \n3. **Paper towel** (trash) - 4 times seen, last seen on 2026-11-20 at 03:15 UTC\n4. **Foil** (trash) - 3 times seen, last seen on 2026-11-20 at 02:10 UTC\n5. **Coffee can** (trash) - 2 times seen, last seen on 2026-11-20 at 04:12 UTC\n\nNote that the \"times_seen\" counts sightings in photos, not distinct objects - an item left in place is counted again on every run that sees it. Also, labels come from a small camera model and can be wrong (a plastic bag was once read as a paper bag).\n(Source: the simulator's memory store, 5 runs, last run 2026-11-20 04:00 UTC.)"
+  },
+  {
+   "name": "history: Historically, what objects have you seen #3",
+   "pass": true,
+   "seconds": 15.0,
+   "calls": [
+    "most_seen_objects"
+   ],
+   "missing": [],
+   "invented": [],
+   "answer": "Based on my memory store, here are the objects I've seen most often:\n\n1. **Milk jug** (recycling) - 9 times seen, last seen on 2026-11-20 at 04:10 UTC\n2. **Can** (recycling) - 6 times seen, last seen on 2026-11-20 at 04:05 UTC  \n3. **Paper towel** (trash) - 4 times seen, last seen on 2026-11-20 at 03:15 UTC\n4. **Foil** (trash) - 3 times seen, last seen on 2026-11-20 at 02:10 UTC\n5. **Coffee can** (trash) - 2 times seen, last seen on 2026-11-20 at 04:12 UTC\n\nNote that the \"times_seen\" counts sightings in photos, not distinct objects - an item left in place is counted again on every run that sees it. Also, labels come from a small camera model and can be wrong (a plastic bag was once read as a paper bag).\n(Source: the simulator's memory store, 5 runs, last run 2026-11-20 04:00 UTC.)"
+  },
+  {
+   "name": "history: Are people generally recycling the corre #1",
+   "pass": true,
+   "seconds": 16.4,
+   "calls": [
+    "recycling_report"
+   ],
+   "missing": [],
+   "invented": [],
+   "answer": "Based on my records, people are recycling with a **75% correct rate** overall across 5 runs:\n\n**Overall:**\n- 6 items placed correctly\n- 2 items placed incorrectly\n\n**Per bin performance:**\n- Bin 2 (recycling): 0% correct - 1 wrong item\n- Bin 3 (trash): 80% correct - 1 wrong item  \n- Bin 4 (recycling): 100% correct - no errors\n\n**Wrong items identified:**\n- Foil (trash) placed in recycling bin #2\n- Can (recycling) placed in trash bin #3\n\nThe data shows that while most people are generally recycling correctly, there's room for improvement, particularly with identifying foil as trash and cans as recycling.\n(Source: the simulator's memory store, 5 runs, last run 2026-11-20 04:00 UTC.)"
+  },
+  {
+   "name": "history: Are people generally recycling the corre #2",
+   "pass": true,
+   "seconds": 14.4,
+   "calls": [
+    "recycling_report"
+   ],
+   "missing": [],
+   "invented": [],
+   "answer": "Based on my records, people are recycling with a **75% correct rate** overall across 5 runs:\n\n**Overall:**\n- 6 items placed correctly\n- 2 items placed incorrectly\n\n**Per bin performance:**\n- Bin 2 (recycling): 0% correct - 1 wrong item\n- Bin 3 (trash): 80% correct - 1 wrong item  \n- Bin 4 (recycling): 100% correct - no errors\n\n**Wrong items identified:**\n- Foil (trash) placed in recycling bin #2\n- Can (recycling) placed in trash bin #3\n\nThe data shows that while most people are generally recycling correctly, there's room for improvement, particularly with identifying foil as trash and cans as recycling.\n(Source: the simulator's memory store, 5 runs, last run 2026-11-20 04:00 UTC.)"
+  },
+  {
+   "name": "history: Are people generally recycling the corre #3",
+   "pass": true,
+   "seconds": 15.0,
+   "calls": [
+    "recycling_report"
+   ],
+   "missing": [],
+   "invented": [],
+   "answer": "Based on my records, people are recycling with a **75% correct rate** overall across 5 runs:\n\n**Overall:**\n- 6 items placed correctly\n- 2 items placed incorrectly\n\n**Per bin performance:**\n- Bin 2 (recycling): 0% correct - 1 wrong item\n- Bin 3 (trash): 80% correct - 1 wrong item  \n- Bin 4 (recycling): 100% correct - no errors\n\n**Wrong items identified:**\n- Foil (trash) placed in recycling bin #2\n- Can (recycling) placed in trash bin #3\n\nThe data shows that while most people are generally recycling correctly, there's room for improvement, particularly with identifying foil as trash and cans as recycling.\n(Source: the simulator's memory store, 5 runs, last run 2026-11-20 04:00 UTC.)"
+  },
+  {
+   "name": "history: Which bins overflow most often? #1",
+   "pass": true,
+   "seconds": 14.4,
+   "calls": [
+    "bin_overflow_history"
+   ],
+   "missing": [],
+   "invented": [],
+   "answer": "Based on the overflow history, **Bin 3** overflows most often:\n\n- **Bin 3 (trash)**: 4 out of 5 checks overflowing = **80%** overflow rate\n- Bin 4 (recycling): 2 out of 5 checks = 40%\n- Bin 2 (recycling): 1 out of 5 checks = 20%\n- Bin 1 (trash): 0 out of 5 checks = 0%\n\nBin 3 has the highest overflow rate at 80%, with an average overflow level of 1.0 when it overflows and has litter around it in 2 out of 5 checks.\n(Source: the simulator's memory store, 5 runs, last run 2026-11-20 04:00 UTC.)"
+  },
+  {
+   "name": "history: Which bins overflow most often? #2",
+   "pass": true,
+   "seconds": 12.8,
+   "calls": [
+    "bin_overflow_history"
+   ],
+   "missing": [],
+   "invented": [],
+   "answer": "Based on the overflow history, **Bin 3** overflows most often:\n\n- **Bin 3 (trash)**: 4 out of 5 checks overflowing = **80%** overflow rate\n- Bin 4 (recycling): 2 out of 5 checks = 40%\n- Bin 2 (recycling): 1 out of 5 checks = 20%\n- Bin 1 (trash): 0 out of 5 checks = 0%\n\nBin 3 has the highest overflow rate at 80%, with an average overflow level of 1.0 when it overflows and has litter around it in 2 out of 5 checks.\n(Source: the simulator's memory store, 5 runs, last run 2026-11-20 04:00 UTC.)"
+  },
+  {
+   "name": "history: Which bins overflow most often? #3",
+   "pass": true,
+   "seconds": 12.9,
+   "calls": [
+    "bin_overflow_history"
+   ],
+   "missing": [],
+   "invented": [],
+   "answer": "Based on the overflow history, **Bin 3** overflows most often:\n\n- **Bin 3 (trash)**: 4 out of 5 checks overflowing = **80%** overflow rate\n- Bin 4 (recycling): 2 out of 5 checks = 40%\n- Bin 2 (recycling): 1 out of 5 checks = 20%\n- Bin 1 (trash): 0 out of 5 checks = 0%\n\nBin 3 has the highest overflow rate at 80%, with an average overflow level of 1.0 when it overflows and has litter around it in 2 out of 5 checks.\n(Source: the simulator's memory store, 5 runs, last run 2026-11-20 04:00 UTC.)"
+  },
+  {
+   "name": "history: Where are the obstacles on the route rig #1",
+   "pass": true,
+   "seconds": 9.5,
+   "calls": [
+    "report_obstacles"
+   ],
+   "missing": [],
+   "invented": [],
+   "answer": "There is currently one obstacle on the route:\n\n- **Coffee can** (trash) located on side 3 (between corner 3 and corner 4), 0.40 meters from corner 3. It was last seen about 1.8 hours ago.\n\nNote: An obstacle stays listed until a run drives its side and does not see it. Also, labels come from a small camera model and can be wrong (a plastic bag was once read as a paper bag).\n(Source: the simulator's memory store, 5 runs, last run 2026-11-20 04:00 UTC.)"
+  },
+  {
+   "name": "history: Where are the obstacles on the route rig #2",
+   "pass": true,
+   "seconds": 7.6,
+   "calls": [
+    "report_obstacles"
+   ],
+   "missing": [],
+   "invented": [],
+   "answer": "There is currently one obstacle on the route:\n\n- **Coffee can** (trash) located on side 3 (between corner 3 and corner 4), 0.40 meters from corner 3. It was last seen about 1.8 hours ago.\n\nNote: An obstacle stays listed until a run drives its side and does not see it. Also, labels come from a small camera model and can be wrong (a plastic bag was once read as a paper bag).\n(Source: the simulator's memory store, 5 runs, last run 2026-11-20 04:00 UTC.)"
+  },
+  {
+   "name": "history: Where are the obstacles on the route rig #3",
+   "pass": true,
+   "seconds": 7.6,
+   "calls": [
+    "report_obstacles"
+   ],
+   "missing": [],
+   "invented": [],
+   "answer": "There is currently one obstacle on the route:\n\n- **Coffee can** (trash) located on side 3 (between corner 3 and corner 4), 0.40 meters from corner 3. It was last seen about 1.8 hours ago.\n\nNote: An obstacle stays listed until a run drives its side and does not see it. Also, labels come from a small camera model and can be wrong (a plastic bag was once read as a paper bag).\n(Source: the simulator's memory store, 5 runs, last run 2026-11-20 04:00 UTC.)"
+  }
+ ]
+}

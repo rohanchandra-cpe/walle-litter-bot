@@ -1,0 +1,446 @@
+{
+  "profile": "plastic_pid",
+  "rtf": 0.9998656602777912,
+  "laps": 1,
+  "tolerance_cm": 5.0,
+  "pass": true,
+  "checks": [
+    {
+      "name": "run finished",
+      "ok": true,
+      "detail": "done"
+    },
+    {
+      "name": "ends within 5 cm of the start",
+      "ok": true,
+      "detail": "1.1 cm, heading +0.9 deg"
+    },
+    {
+      "name": "bin_2 whole bin in frame",
+      "ok": true,
+      "detail": "bearing to bin +9.7 deg, extent 0.81 wide / 0.85 tall of the half-frame, photo photos/bin_2_step2.jpg"
+    },
+    {
+      "name": "bin_3 whole bin in frame",
+      "ok": true,
+      "detail": "bearing to bin +2.1 deg, extent 0.51 wide / 0.79 tall of the half-frame, photo photos/bin_3_step6.jpg"
+    },
+    {
+      "name": "bin_4 whole bin in frame",
+      "ok": true,
+      "detail": "bearing to bin +2.0 deg, extent 0.51 wide / 0.81 tall of the half-frame, photo photos/bin_4_step10.jpg"
+    },
+    {
+      "name": "bin_1 whole bin in frame",
+      "ok": true,
+      "detail": "bearing to bin -0.1 deg, extent 0.45 wide / 0.82 tall of the half-frame, photo photos/bin_1_step14.jpg"
+    }
+  ],
+  "corners": [
+    {
+      "corner": 2,
+      "true_error_cm": 2.56,
+      "true_heading_deg": 0.62
+    },
+    {
+      "corner": 3,
+      "true_error_cm": 2.91,
+      "true_heading_deg": 89.95
+    },
+    {
+      "corner": 4,
+      "true_error_cm": 1.79,
+      "true_heading_deg": 179.14
+    },
+    {
+      "corner": 1,
+      "true_error_cm": 1.0,
+      "true_heading_deg": -91.27
+    }
+  ],
+  "summary": {
+    "run_id": "20261119_020047",
+    "scenario": "default",
+    "laps": 1,
+    "bins": [
+      "bin_1",
+      "bin_2",
+      "bin_3",
+      "bin_4"
+    ],
+    "config": {
+      "feedback_topic": "/odometry/filtered",
+      "command_rate_hz": 20,
+      "status_topic": "/walle/route/status",
+      "laps": 1,
+      "dwell_s": 3.0,
+      "face_bins": true,
+      "side": {
+        "min_speed_mps": 0.08,
+        "max_speed_mps": 0.15,
+        "speed_gain": 1.5,
+        "tolerance_m": 0.005,
+        "cross_track_gain": 4.0,
+        "max_correction_deg": 20.0,
+        "heading_gain": 2.0,
+        "max_turn_rps": 0.5,
+        "timeout_s": 30.0,
+        "correct_tol_m": 0.015,
+        "max_corrections": 2
+      },
+      "turn": {
+        "min_rate_rps": 1.0,
+        "max_rate_rps": 1.5,
+        "tolerance_deg": 1.0,
+        "correct_tol_deg": 3.0,
+        "max_corrections": 2,
+        "settle_s": 0.3
+      },
+      "coast": {
+        "side_s": 0.2,
+        "turn_s": 0.06,
+        "adapt": true,
+        "adapt_gain": 0.5,
+        "max_s": 0.5
+      },
+      "zero_velocity": {
+        "enabled": true,
+        "estimate_bias": true,
+        "start_hold_s": 10.0,
+        "max_move_m": 0.002,
+        "max_turn_deg": 0.2
+      },
+      "log_rate_hz": 10,
+      "camera_url": "http://localhost:8080/capture",
+      "results_dir": "results/route"
+    },
+    "coast_end_s": {
+      "side": 0.187,
+      "turn": 0.154
+    },
+    "corrections": 3,
+    "zero_velocity_heading_deg": 0.059,
+    "gyro_bias_dps": 0.005,
+    "holds": [
+      {
+        "seconds": 10.01,
+        "raw_drift_deg": -0.001,
+        "bias_dps": -0.0001
+      },
+      {
+        "seconds": 3.0,
+        "raw_drift_deg": 0.075,
+        "bias_dps": 0.0057
+      },
+      {
+        "seconds": 3.0,
+        "raw_drift_deg": 0.014,
+        "bias_dps": 0.0055
+      },
+      {
+        "seconds": 3.0,
+        "raw_drift_deg": 0.019,
+        "bias_dps": 0.0056
+      },
+      {
+        "seconds": 3.0,
+        "raw_drift_deg": 0.002,
+        "bias_dps": 0.005
+      }
+    ],
+    "started_utc": "2026-11-19T02:00:48+00:00",
+    "ended_utc": "2026-11-19T02:01:59+00:00",
+    "status": "done",
+    "reason": null,
+    "source": "sim",
+    "distance_m": 4.007,
+    "start": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "end_poses": {
+      "odom": [
+        -0.0014,
+        -0.0006,
+        2.13
+      ],
+      "wheel": [
+        0.2277,
+        -0.1521,
+        25.21
+      ],
+      "ground_truth": [
+        -0.0048,
+        0.0095,
+        0.93
+      ]
+    },
+    "end_errors": {
+      "odom": {
+        "position_m": 0.0015,
+        "dx_m": -0.0014,
+        "dy_m": -0.0006,
+        "heading_deg": 2.13
+      },
+      "wheel": {
+        "position_m": 0.2738,
+        "dx_m": 0.2277,
+        "dy_m": -0.1521,
+        "heading_deg": 25.21
+      },
+      "ground_truth": {
+        "position_m": 0.0106,
+        "dx_m": -0.0048,
+        "dy_m": 0.0095,
+        "heading_deg": 0.93
+      }
+    },
+    "events": [
+      {
+        "step": 0,
+        "event": "arrived",
+        "corner": 2,
+        "target": [
+          1.0,
+          0.0
+        ],
+        "poses": {
+          "odom": [
+            0.9989,
+            -0.0009,
+            0.69
+          ],
+          "wheel": [
+            0.9981,
+            0.0319,
+            4.48
+          ],
+          "ground_truth": [
+            0.9744,
+            -0.0015,
+            0.62
+          ]
+        },
+        "distance_m": 0.999,
+        "coast_side_s": 0.192,
+        "coast_turn_s": 0.06,
+        "corrections": 0,
+        "true_error_m": 0.0256
+      },
+      {
+        "step": 1,
+        "event": "facing_bin",
+        "corner": 2,
+        "bin": "bin_2",
+        "target_heading_deg": -45.0,
+        "poses": {
+          "odom": [
+            0.9993,
+            -0.0008,
+            -52.76
+          ],
+          "wheel": [
+            0.9983,
+            0.0318,
+            -50.71
+          ],
+          "ground_truth": [
+            0.975,
+            -0.0018,
+            -53.18
+          ]
+        },
+        "est_heading_error_deg": -7.76,
+        "true_bearing_error_deg": 9.67,
+        "photo": "photos/bin_2_step2.jpg",
+        "held_heading_drift_deg": 0.076,
+        "in_frame_h": 0.81,
+        "in_frame_v": 0.845
+      },
+      {
+        "step": 4,
+        "event": "arrived",
+        "corner": 3,
+        "target": [
+          1.0,
+          1.0
+        ],
+        "poses": {
+          "odom": [
+            1.0011,
+            0.999,
+            90.56
+          ],
+          "wheel": [
+            0.874,
+            1.0239,
+            99.83
+          ],
+          "ground_truth": [
+            0.9878,
+            0.9736,
+            89.95
+          ]
+        },
+        "distance_m": 2.0,
+        "coast_side_s": 0.186,
+        "coast_turn_s": 0.114,
+        "corrections": 3,
+        "true_error_m": 0.0291
+      },
+      {
+        "step": 5,
+        "event": "facing_bin",
+        "corner": 3,
+        "bin": "bin_3",
+        "target_heading_deg": 45.0,
+        "poses": {
+          "odom": [
+            1.0012,
+            0.9994,
+            44.72
+          ],
+          "wheel": [
+            0.8741,
+            1.0241,
+            52.38
+          ],
+          "ground_truth": [
+            0.988,
+            0.9741,
+            43.69
+          ]
+        },
+        "est_heading_error_deg": -0.28,
+        "true_bearing_error_deg": 2.07,
+        "photo": "photos/bin_3_step6.jpg",
+        "held_heading_drift_deg": -0.003,
+        "in_frame_h": 0.505,
+        "in_frame_v": 0.791
+      },
+      {
+        "step": 8,
+        "event": "arrived",
+        "corner": 4,
+        "target": [
+          0.0,
+          1.0
+        ],
+        "poses": {
+          "odom": [
+            0.0007,
+            1.0013,
+            179.86
+          ],
+          "wheel": [
+            -0.1,
+            0.7953,
+            -164.93
+          ],
+          "ground_truth": [
+            0.0121,
+            0.9868,
+            179.14
+          ]
+        },
+        "distance_m": 3.002,
+        "coast_side_s": 0.181,
+        "coast_turn_s": 0.133,
+        "corrections": 3,
+        "true_error_m": 0.0179
+      },
+      {
+        "step": 9,
+        "event": "facing_bin",
+        "corner": 4,
+        "bin": "bin_4",
+        "target_heading_deg": 135.0,
+        "poses": {
+          "odom": [
+            0.0003,
+            1.0014,
+            133.96
+          ],
+          "wheel": [
+            -0.1002,
+            0.7953,
+            147.62
+          ],
+          "ground_truth": [
+            0.0116,
+            0.987,
+            132.88
+          ]
+        },
+        "est_heading_error_deg": -1.04,
+        "true_bearing_error_deg": 2.04,
+        "photo": "photos/bin_4_step10.jpg",
+        "held_heading_drift_deg": 0.002,
+        "in_frame_h": 0.509,
+        "in_frame_v": 0.808
+      },
+      {
+        "step": 12,
+        "event": "arrived",
+        "corner": 1,
+        "target": [
+          0.0,
+          0.0
+        ],
+        "poses": {
+          "odom": [
+            -0.0013,
+            -0.0008,
+            -90.35
+          ],
+          "wheel": [
+            0.2278,
+            -0.1524,
+            -69.28
+          ],
+          "ground_truth": [
+            -0.0045,
+            0.0089,
+            -91.27
+          ]
+        },
+        "distance_m": 4.006,
+        "coast_side_s": 0.187,
+        "coast_turn_s": 0.153,
+        "corrections": 3,
+        "true_error_m": 0.01
+      },
+      {
+        "step": 13,
+        "event": "facing_bin",
+        "corner": 1,
+        "bin": "bin_1",
+        "target_heading_deg": -135.0,
+        "poses": {
+          "odom": [
+            -0.0014,
+            -0.0011,
+            -132.85
+          ],
+          "wheel": [
+            0.2278,
+            -0.1526,
+            -113.31
+          ],
+          "ground_truth": [
+            -0.0047,
+            0.0084,
+            -134.19
+          ]
+        },
+        "est_heading_error_deg": 2.15,
+        "true_bearing_error_deg": -0.07,
+        "photo": "photos/bin_1_step14.jpg",
+        "held_heading_drift_deg": -0.015,
+        "in_frame_h": 0.447,
+        "in_frame_v": 0.824
+      }
+    ]
+  }
+}

@@ -1,0 +1,207 @@
+{
+ "run_id": "20261129_173902",
+ "source": "robot",
+ "kind": "route",
+ "sides_done": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "looks": [
+  {
+   "step": 0,
+   "side": 1,
+   "kind": "corner_look",
+   "t_utc": "2026-11-29T17:39:44+00:00",
+   "photo": "photos/side1_step0_look.jpg",
+   "tilt_deg": -15.05,
+   "pose": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "seconds": 13.462,
+   "items": [
+    {
+     "label": "can",
+     "category": "recycling",
+     "conf": null,
+     "bbox": [
+      278.4,
+      108.5,
+      370.6,
+      359.0
+     ],
+     "center": [
+      0.4004,
+      0.0086
+     ],
+     "radius_m": 0.03,
+     "width_m": 0.043,
+     "dist_m": 0.4005,
+     "cut": false,
+     "along": 0.4004,
+     "cross": 0.0086,
+     "blocks": true,
+     "small": false,
+     "vlm_name": "metal drink or coffee can",
+     "vlm_description": "A cylindrical metal can with a light cream-colored label featuring blue text and graphics, exhibiting a slight metallic sheen."
+    }
+   ],
+   "rejected": [
+    {
+     "label": "not_trash",
+     "bbox": [
+      498.9,
+      16.1,
+      639.4,
+      62.2
+     ],
+     "vlm_name": "black bin",
+     "vlm_description": "The object is made of plastic, has a matte gray color, and features a rectangular shape with a smooth surface that reflects light slightly."
+    }
+   ]
+  },
+  {
+   "step": 5,
+   "side": 2,
+   "kind": "corner_look",
+   "t_utc": "2026-11-29T17:41:25+00:00",
+   "photo": "photos/side2_step5_look.jpg",
+   "tilt_deg": -15.05,
+   "pose": [
+    0.992,
+    0.0021,
+    91.27
+   ],
+   "seconds": 9.308,
+   "items": [],
+   "rejected": []
+  },
+  {
+   "step": 10,
+   "side": 3,
+   "kind": "corner_look",
+   "t_utc": "2026-11-29T17:43:12+00:00",
+   "photo": "photos/side3_step10_look.jpg",
+   "tilt_deg": -15.05,
+   "pose": [
+    1.0003,
+    0.9966,
+    -179.12
+   ],
+   "seconds": 9.403,
+   "items": [
+    {
+     "label": "yogurt_container",
+     "category": "recycling",
+     "conf": null,
+     "bbox": [
+      510.7,
+      146.4,
+      541.4,
+      162.2
+     ],
+     "center": [
+      -0.1509,
+      1.3428
+     ],
+     "radius_m": 0.03,
+     "width_m": 0.0543,
+     "dist_m": 1.2022,
+     "cut": false,
+     "along": 1.1509,
+     "cross": -0.3428,
+     "blocks": false,
+     "small": false,
+     "vlm_name": "white plastic yogurt tub or cup",
+     "vlm_description": "A white, opaque plastic container with a smooth surface and rounded edges, likely a yogurt tub."
+    }
+   ],
+   "rejected": []
+  },
+  {
+   "step": 15,
+   "side": 4,
+   "kind": "corner_look",
+   "t_utc": "2026-11-29T17:44:30+00:00",
+   "photo": "photos/side4_step15_look.jpg",
+   "tilt_deg": -15.05,
+   "pose": [
+    0.0021,
+    0.9993,
+    -89.26
+   ],
+   "seconds": 5.203,
+   "items": [],
+   "rejected": [
+    {
+     "label": "not_trash",
+     "bbox": [
+      0.0,
+      119.0,
+      406.4,
+      181.9
+     ],
+     "vlm_name": "carpet",
+     "vlm_description": "A cylindrical object made of textured, light-colored material with a matte finish and no shine."
+    }
+   ]
+  }
+ ],
+ "obstacles": [
+  {
+   "id": 1,
+   "step": 0,
+   "side": 1,
+   "t_utc": "2026-11-29T17:39:44+00:00",
+   "found_by": "look",
+   "label": "can",
+   "category": "recycling",
+   "conf": null,
+   "radius_m": 0.03,
+   "obj_xy": [
+    0.4004,
+    0.0086
+   ],
+   "position_source": "camera",
+   "camera_xy": [
+    0.4004,
+    0.0086
+   ],
+   "camera_cut": false,
+   "sonar_xy": null,
+   "sonar": null,
+   "along": 0.4004,
+   "cross": 0.0086,
+   "photo": "photos/side1_step0_look.jpg",
+   "pose": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "action": "detour",
+   "detour": {
+    "start_along": 0.1504,
+    "end_along": 0.8404,
+    "offset_m": 0.2046,
+    "depth_m": 0.25,
+    "rejoins_corner": false,
+    "group": [
+     1
+    ]
+   },
+   "confirmed": true,
+   "bbox": [
+    278.4,
+    108.5,
+    370.6,
+    359.0
+   ],
+   "vlm_name": "metal drink or coffee can",
+   "vlm_description": "A cylindrical metal can with a light cream-colored label featuring blue text and graphics, exhibiting a slight metallic sheen."
+  }
+ ],
+ "truth": null
+}
