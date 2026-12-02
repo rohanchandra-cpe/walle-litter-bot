@@ -1,0 +1,336 @@
+{
+ "run_id": "20261129_180559",
+ "source": "robot",
+ "kind": "trip",
+ "sides_done": [
+  1,
+  2,
+  2,
+  1
+ ],
+ "looks": [
+  {
+   "step": 0,
+   "side": 1,
+   "kind": "corner_look",
+   "t_utc": "2026-11-29T18:06:51+00:00",
+   "photo": "photos/side1_step0_look.jpg",
+   "tilt_deg": -15.05,
+   "pose": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "seconds": 26.729,
+   "items": [
+    {
+     "label": "can",
+     "category": "recycling",
+     "conf": null,
+     "bbox": [
+      279.0,
+      93.6,
+      389.1,
+      338.9
+     ],
+     "center": [
+      0.4222,
+      0.0031
+     ],
+     "radius_m": 0.03,
+     "width_m": 0.0556,
+     "dist_m": 0.4222,
+     "cut": false,
+     "along": 0.4222,
+     "cross": 0.0031,
+     "blocks": true,
+     "small": false,
+     "vlm_name": "metal drink or coffee can",
+     "vlm_description": "A cylindrical metal can with a light cream-colored body and blue accents, featuring printed text and graphics; it has a smooth, slightly reflective surface typical of aluminum beverage cans."
+    }
+   ],
+   "rejected": [
+    {
+     "label": "not_trash",
+     "bbox": [
+      130.1,
+      2.6,
+      251.9,
+      31.4
+     ],
+     "vlm_name": "black bin",
+     "vlm_description": "A rectangular object made of matte black material with a smooth surface and slight sheen."
+    }
+   ]
+  },
+  {
+   "step": 3,
+   "side": 2,
+   "kind": "corner_look",
+   "t_utc": "2026-11-29T18:07:29+00:00",
+   "photo": "photos/side2_step3_look.jpg",
+   "tilt_deg": -15.05,
+   "pose": [
+    0.9947,
+    0.0019,
+    89.61
+   ],
+   "seconds": 12.264,
+   "items": [
+    {
+     "label": "plastic_bag",
+     "category": "trash",
+     "conf": null,
+     "bbox": [
+      502.5,
+      68.5,
+      513.1,
+      94.5
+     ],
+     "center": [
+      9.3873,
+      25.2108
+     ],
+     "radius_m": 0.15,
+     "width_m": 0.4621,
+     "dist_m": 26.5692,
+     "cut": false,
+     "along": 25.2108,
+     "cross": -8.3873,
+     "blocks": false,
+     "small": false,
+     "vlm_name": "plastic film bag",
+     "vlm_description": "A crumpled, translucent grayish-white object with a glossy, reflective surface that catches light in streaks."
+    },
+    {
+     "label": "paper_towel",
+     "category": "trash",
+     "conf": null,
+     "bbox": [
+      478.7,
+      140.6,
+      553.6,
+      189.1
+     ],
+     "center": [
+      1.257,
+      0.8828
+     ],
+     "radius_m": 0.048,
+     "width_m": 0.0959,
+     "dist_m": 0.9191,
+     "cut": false,
+     "along": 0.8828,
+     "cross": -0.257,
+     "blocks": false,
+     "small": false,
+     "vlm_name": "tissue",
+     "vlm_description": "A crumpled, matte white object with soft folds and no visible shine, consistent in appearance with used tissue paper."
+    },
+    {
+     "label": "foil",
+     "category": "recycling",
+     "conf": null,
+     "bbox": [
+      544.6,
+      147.8,
+      638.7,
+      182.9
+     ],
+     "center": [
+      1.3901,
+      0.9443
+     ],
+     "radius_m": 0.0643,
+     "width_m": 0.1287,
+     "dist_m": 1.022,
+     "cut": false,
+     "along": 0.9443,
+     "cross": -0.3901,
+     "blocks": false,
+     "small": false,
+     "vlm_name": "foil",
+     "vlm_description": "A small, shiny silver object with an irregular, crumpled shape that reflects light, consistent with aluminum foil."
+    }
+   ],
+   "rejected": []
+  },
+  {
+   "step": 8,
+   "side": 2,
+   "kind": "corner_look",
+   "t_utc": "2026-11-29T18:09:31+00:00",
+   "photo": "photos/side2_step8_look.jpg",
+   "tilt_deg": -15.05,
+   "pose": [
+    0.9989,
+    1.0013,
+    -87.58
+   ],
+   "seconds": 8.592,
+   "items": [],
+   "rejected": [
+    {
+     "label": "not_trash",
+     "bbox": [
+      0.0,
+      23.9,
+      165.9,
+      69.4
+     ],
+     "vlm_name": "black bin",
+     "vlm_description": "A matte black, rectangular object with rounded corners and a smooth surface."
+    }
+   ]
+  },
+  {
+   "step": 11,
+   "side": 1,
+   "kind": "corner_look",
+   "t_utc": "2026-11-29T18:09:53+00:00",
+   "photo": "photos/side1_step11_look.jpg",
+   "tilt_deg": -15.05,
+   "pose": [
+    0.9999,
+    0.0054,
+    -177.45
+   ],
+   "seconds": 10.627,
+   "items": [
+    {
+     "label": "can",
+     "category": "recycling",
+     "conf": null,
+     "bbox": [
+      280.3,
+      74.9,
+      396.2,
+      360.0
+     ],
+     "center": [
+      0.6009,
+      -0.0137
+     ],
+     "radius_m": 0.03,
+     "width_m": 0.0539,
+     "dist_m": 0.3994,
+     "cut": false,
+     "along": 0.3991,
+     "cross": 0.0137,
+     "blocks": true,
+     "small": false,
+     "vlm_name": "metal drink or coffee can",
+     "vlm_description": "A cylindrical metal can with a light beige body and blue rim, featuring printed nutritional information and barcodes, exhibiting a matte finish."
+    }
+   ],
+   "rejected": []
+  }
+ ],
+ "obstacles": [
+  {
+   "id": 1,
+   "step": 0,
+   "side": 1,
+   "t_utc": "2026-11-29T18:06:51+00:00",
+   "found_by": "look",
+   "label": "can",
+   "category": "recycling",
+   "conf": null,
+   "radius_m": 0.03,
+   "obj_xy": [
+    0.4222,
+    0.0031
+   ],
+   "position_source": "camera",
+   "camera_xy": [
+    0.4222,
+    0.0031
+   ],
+   "camera_cut": false,
+   "sonar_xy": null,
+   "sonar": null,
+   "along": 0.4222,
+   "cross": 0.0031,
+   "photo": "photos/side1_step0_look.jpg",
+   "pose": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "action": "detour",
+   "detour": {
+    "start_along": 0.1722,
+    "end_along": 0.8622,
+    "offset_m": 0.1991,
+    "depth_m": 0.25,
+    "rejoins_corner": false,
+    "group": [
+     1
+    ]
+   },
+   "confirmed": true,
+   "direction": "ccw",
+   "bbox": [
+    279.0,
+    93.6,
+    389.1,
+    338.9
+   ],
+   "vlm_name": "metal drink or coffee can",
+   "vlm_description": "A cylindrical metal can with a light cream-colored body and blue accents, featuring printed text and graphics; it has a smooth, slightly reflective surface typical of aluminum beverage cans."
+  },
+  {
+   "id": 2,
+   "step": 11,
+   "side": 1,
+   "t_utc": "2026-11-29T18:09:53+00:00",
+   "found_by": "look",
+   "label": "can",
+   "category": "recycling",
+   "conf": null,
+   "radius_m": 0.03,
+   "obj_xy": [
+    0.6009,
+    -0.0137
+   ],
+   "position_source": "camera",
+   "camera_xy": [
+    0.6009,
+    -0.0137
+   ],
+   "camera_cut": false,
+   "sonar_xy": null,
+   "sonar": null,
+   "along": 0.3991,
+   "cross": 0.0137,
+   "photo": "photos/side1_step11_look.jpg",
+   "pose": [
+    0.9999,
+    0.0054,
+    -177.45
+   ],
+   "action": "detour",
+   "detour": {
+    "start_along": 0.1491,
+    "end_along": 0.8391,
+    "offset_m": 0.196,
+    "depth_m": 0.25,
+    "rejoins_corner": false,
+    "group": [
+     2
+    ]
+   },
+   "confirmed": true,
+   "direction": "cw",
+   "bbox": [
+    280.3,
+    74.9,
+    396.2,
+    360.0
+   ],
+   "vlm_name": "metal drink or coffee can",
+   "vlm_description": "A cylindrical metal can with a light beige body and blue rim, featuring printed nutritional information and barcodes, exhibiting a matte finish."
+  }
+ ],
+ "truth": null
+}

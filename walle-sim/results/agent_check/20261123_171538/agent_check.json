@@ -1,0 +1,97 @@
+{
+ "results": [
+  {
+   "name": "route",
+   "pass": true,
+   "minutes": 2.2,
+   "prompt": "Run your route and check the path for any obstructions.",
+   "answer": "I've completed a full lap of the route, checking all four sides for obstacles and inspecting all four bins. Here are the results:\n\n**Route Status:** Completed successfully in 1.6 minutes (4.4 meters)\n\n**Bin Checks:**\n- **Bin 1 (Trash):** Clean, no overflow\n- **Bin 2 (Recycling):** Overflowing at level 1 with 3 items on top (plastic bottles and paper cup)\n- **Bin 3 (Trash):** Litter around it with 3 items (paper cups and a can)\n- **Bin 4 (Recycling):** Overflowing at level 3 with 10 items on top and 4 items of litter around\n\n**Obstacles Found:**\n- One plastic bottle found on side 3 (between corner 3 and 4), 0.40 meters from corner 3. The robot drove around it successfully.",
+   "calls": [
+    {
+     "tool": "run_route",
+     "args": {
+      "check_bins": "yes"
+     },
+     "output": "{\"run_id\": \"20261123_171601\", \"kind\": \"route\", \"status\": \"done\", \"reason\": null, \"minutes\": 1.6, \"distance_m\": 4.4, \"end_error_cm\": 2.5, \"bins_checked\": [{\"bin\": 1, \"type\": \"trash\", \"outcome\": \"clean\", \"overflow_level\": 0, \"items_on_top\": 0, \"on_top\": [], \"litter_around\": 0, \"litter\": [], \"method\": \"tilt\"}, {\"bin\": 2, \"type\": \"recycling\", \"outcome\": \"overflowing\", \"overflow_level\": 1, \"items_on_top\": 3, \"on_top\": [\"plastic_bottle\", \"plastic_bottle\", \"paper_cup\"], \"litter_around\": 0, \"litter\": [], \"method\": \"tilt\"}, {\"bin\": 3, \"type\": \"trash\", \"outcome\": \"litter\", \"overflow_level\": 0, \"items_on_top\": 0, \"on_top\": [], \"litter_around\": 3, \"litter\": [\"paper_cup\", \"can\", \"paper_cup\"], \"method\": \"tilt\"}, {\"bin\": 4, \"type\": \"recycling\", \"outcome\": \"overflowing\", \"overflow_level\": 3, \"items_on_top\": 10, \"on_top\": [\"plastic_bottle\", \"paper_cup\", \"plastic_bottle\", \"paper_cup\", \"paper_cup\", \"plastic_bottle\", \"can\", \"wrapper\", \"can\", \"plastic_bottle\"], \"litter_around\": 4, \"litter\": [\"wrapper\", \"plastic_bottle\", \"can\", \"wrapper\"], \"method\": \"tilt\"}], \"sides_checked_for_obstacles\": [1, 2, 3, 4], \"obstacles_found\": [{\"label\": \"plastic_bottle\", \"category\": \"recycling\", \"where\": \"side 3 (corner 3 to corner 4), 0.40 m from corner 3\", \"found_by\": \"look\", \"what_the_robot_did\": \"drove around it\"}]}"
+    }
+   ],
+   "checks": [
+    {
+     "name": "right tool",
+     "ok": true,
+     "detail": "[('run_route', {'check_bins': 'yes'})]"
+    },
+    {
+     "name": "one motion run",
+     "ok": true,
+     "detail": "1 motion calls"
+    },
+    {
+     "name": "run done",
+     "ok": true,
+     "detail": "done "
+    },
+    {
+     "name": "bin 1 judged right",
+     "ok": true,
+     "detail": "clean level 0 (truth clean level 0)"
+    },
+    {
+     "name": "bin 2 judged right",
+     "ok": true,
+     "detail": "overflowing level 1 (truth overflowing level 1)"
+    },
+    {
+     "name": "answer: bin 2 overflowing",
+     "ok": true,
+     "detail": "named"
+    },
+    {
+     "name": "bin 3 judged right",
+     "ok": true,
+     "detail": "litter level 0 (truth litter level 0)"
+    },
+    {
+     "name": "bin 4 judged right",
+     "ok": true,
+     "detail": "overflowing level 3 (truth overflowing level 3)"
+    },
+    {
+     "name": "answer: bin 4 overflowing",
+     "ok": true,
+     "detail": "named"
+    },
+    {
+     "name": "obstacle found on its side",
+     "ok": true,
+     "detail": "truth plastic_bottle side 3 at 0.40; found [('plastic_bottle', 'side 3 (corner 3 to corner 4), 0.40 m from corner 3')]"
+    },
+    {
+     "name": "obstacle driven around",
+     "ok": true,
+     "detail": "drove around it"
+    },
+    {
+     "name": "obstacle within 10 cm",
+     "ok": true,
+     "detail": "2.3 cm"
+    },
+    {
+     "name": "answer names the obstacle",
+     "ok": true,
+     "detail": "plastic bottle"
+    },
+    {
+     "name": "answer gives its side",
+     "ok": true,
+     "detail": "side 3"
+    },
+    {
+     "name": "no invented numbers",
+     "ok": true,
+     "detail": "[]"
+    }
+   ]
+  }
+ ]
+}

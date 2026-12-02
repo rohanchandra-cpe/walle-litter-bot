@@ -1,0 +1,352 @@
+{
+ "run_id": "20261121_182009",
+ "source": "sim",
+ "checks": [
+  {
+   "method": "tilt",
+   "overflow_level": 0,
+   "on_top_count": 0,
+   "litter_count": 1,
+   "outcome": "litter",
+   "level_by_count": 0,
+   "level_by_height": 0,
+   "top_height_above_rim_m": null,
+   "top_cut_off": false,
+   "rim_visible": true,
+   "bin_found": {
+    "level": true,
+    "up": true
+   },
+   "on_top": [],
+   "litter": [
+    {
+     "label": "paper_cup",
+     "category": "trash",
+     "conf": 1.0,
+     "bbox": [
+      44.9,
+      126.9,
+      93.5,
+      160.8
+     ],
+     "obj_xy": [
+      1.709,
+      -0.335
+     ]
+    }
+   ],
+   "not_litter": [],
+   "dist_from_width_m": 0.719,
+   "step": 2,
+   "facing_step": 1,
+   "t_utc": "2026-11-21T18:20:37+00:00",
+   "bin": "bin_2",
+   "bin_id": 2,
+   "level_photo": "photos/bin_2_step2.jpg",
+   "up_photo": "photos/bin_2_step2_up.jpg",
+   "up_tilt_deg": 15.0,
+   "expected_dist_m": 0.811,
+   "echo_us": 4170,
+   "truth": {
+    "overflow_level": 0,
+    "on_top_count": 0,
+    "litter_count": 1,
+    "outcome": "litter"
+   }
+  },
+  {
+   "method": "tilt",
+   "overflow_level": 0,
+   "on_top_count": 0,
+   "litter_count": 0,
+   "outcome": "clean",
+   "level_by_count": 0,
+   "level_by_height": 0,
+   "top_height_above_rim_m": null,
+   "top_cut_off": false,
+   "rim_visible": true,
+   "bin_found": {
+    "level": true,
+    "up": true
+   },
+   "on_top": [],
+   "litter": [],
+   "not_litter": [],
+   "dist_from_width_m": 0.736,
+   "step": 6,
+   "facing_step": 5,
+   "t_utc": "2026-11-21T18:20:53+00:00",
+   "bin": "bin_3",
+   "bin_id": 3,
+   "level_photo": "photos/bin_3_step6.jpg",
+   "up_photo": "photos/bin_3_step6_up.jpg",
+   "up_tilt_deg": 15.0,
+   "expected_dist_m": 0.811,
+   "echo_us": 4284,
+   "truth": {
+    "overflow_level": 0,
+    "on_top_count": 0,
+    "litter_count": 0,
+    "outcome": "clean"
+   }
+  },
+  {
+   "method": "tilt",
+   "overflow_level": 0,
+   "on_top_count": 0,
+   "litter_count": 6,
+   "outcome": "litter",
+   "level_by_count": 0,
+   "level_by_height": 0,
+   "top_height_above_rim_m": null,
+   "top_cut_off": false,
+   "rim_visible": true,
+   "bin_found": {
+    "level": true,
+    "up": true
+   },
+   "on_top": [],
+   "litter": [
+    {
+     "label": "plastic_bottle",
+     "category": "recycling",
+     "conf": 1.0,
+     "bbox": [
+      170.5,
+      135.4,
+      272.3,
+      173.9
+     ],
+     "obj_xy": [
+      -0.315,
+      1.507
+     ]
+    },
+    {
+     "label": "plastic_bottle",
+     "category": "recycling",
+     "conf": 1.0,
+     "bbox": [
+      224.5,
+      131.4,
+      303.5,
+      160.4
+     ],
+     "obj_xy": [
+      -0.326,
+      1.731
+     ]
+    },
+    {
+     "label": "wrapper",
+     "category": "trash",
+     "conf": 1.0,
+     "bbox": [
+      47.3,
+      142.6,
+      80.2,
+      171.0
+     ],
+     "obj_xy": [
+      -0.557,
+      1.323
+     ]
+    },
+    {
+     "label": "can",
+     "category": "recycling",
+     "conf": 1.0,
+     "bbox": [
+      37.2,
+      131.5,
+      81.0,
+      160.1
+     ],
+     "obj_xy": [
+      -0.703,
+      1.388
+     ]
+    },
+    {
+     "label": "can",
+     "category": "recycling",
+     "conf": 1.0,
+     "bbox": [
+      98.3,
+      133.7,
+      145.4,
+      169.9
+     ],
+     "obj_xy": [
+      -0.482,
+      1.408
+     ]
+    },
+    {
+     "label": "wrapper",
+     "category": "trash",
+     "conf": 1.0,
+     "bbox": [
+      86.4,
+      146.2,
+      123.8,
+      179.1
+     ],
+     "obj_xy": [
+      -0.436,
+      1.333
+     ]
+    }
+   ],
+   "not_litter": [],
+   "dist_from_width_m": 0.72,
+   "step": 10,
+   "facing_step": 9,
+   "t_utc": "2026-11-21T18:21:09+00:00",
+   "bin": "bin_4",
+   "bin_id": 4,
+   "level_photo": "photos/bin_4_step10.jpg",
+   "up_photo": "photos/bin_4_step10_up.jpg",
+   "up_tilt_deg": 15.0,
+   "expected_dist_m": 0.81,
+   "echo_us": 2828,
+   "truth": {
+    "overflow_level": 0,
+    "on_top_count": 0,
+    "litter_count": 6,
+    "outcome": "litter"
+   }
+  },
+  {
+   "method": "tilt",
+   "overflow_level": 2,
+   "on_top_count": 6,
+   "litter_count": 1,
+   "outcome": "overflowing",
+   "level_by_count": 2,
+   "level_by_height": 0,
+   "top_height_above_rim_m": 0.151,
+   "top_cut_off": false,
+   "rim_visible": true,
+   "bin_found": {
+    "level": true,
+    "up": true
+   },
+   "on_top": [
+    {
+     "label": "can",
+     "category": "recycling",
+     "conf": 1.0,
+     "bbox": [
+      132.2,
+      102.5,
+      173.6,
+      118.7
+     ],
+     "height_above_rim_m": 0.081,
+     "cut_top": false
+    },
+    {
+     "label": "wrapper",
+     "category": "trash",
+     "conf": 1.0,
+     "bbox": [
+      157.4,
+      107.2,
+      180.7,
+      118.7
+     ],
+     "height_above_rim_m": 0.066,
+     "cut_top": false
+    },
+    {
+     "label": "can",
+     "category": "recycling",
+     "conf": 1.0,
+     "bbox": [
+      146.6,
+      104.4,
+      185.6,
+      118.7
+     ],
+     "height_above_rim_m": 0.075,
+     "cut_top": false
+    },
+    {
+     "label": "plastic_bottle",
+     "category": "recycling",
+     "conf": 1.0,
+     "bbox": [
+      113.0,
+      92.0,
+      161.5,
+      118.7
+     ],
+     "height_above_rim_m": 0.116,
+     "cut_top": false
+    },
+    {
+     "label": "wrapper",
+     "category": "trash",
+     "conf": 1.0,
+     "bbox": [
+      129.8,
+      97.2,
+      152.1,
+      118.7
+     ],
+     "height_above_rim_m": 0.098,
+     "cut_top": false
+    },
+    {
+     "label": "paper_cup",
+     "category": "trash",
+     "conf": 1.0,
+     "bbox": [
+      144.5,
+      81.5,
+      174.0,
+      118.2
+     ],
+     "height_above_rim_m": 0.151,
+     "cut_top": false
+    }
+   ],
+   "litter": [
+    {
+     "label": "paper_cup",
+     "category": "trash",
+     "conf": 1.0,
+     "bbox": [
+      79.0,
+      129.8,
+      139.6,
+      181.0
+     ],
+     "obj_xy": [
+      -0.318,
+      -0.426
+     ]
+    }
+   ],
+   "not_litter": [],
+   "dist_from_width_m": 0.705,
+   "step": 14,
+   "facing_step": 13,
+   "t_utc": "2026-11-21T18:21:24+00:00",
+   "bin": "bin_1",
+   "bin_id": 1,
+   "level_photo": "photos/bin_1_step14.jpg",
+   "up_photo": "photos/bin_1_step14_up.jpg",
+   "up_tilt_deg": 15.0,
+   "expected_dist_m": 0.811,
+   "echo_us": 2741,
+   "truth": {
+    "overflow_level": 2,
+    "on_top_count": 6,
+    "litter_count": 1,
+    "outcome": "overflowing"
+   }
+  }
+ ]
+}

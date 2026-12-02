@@ -37,8 +37,10 @@ Guidance for Claude Code (and any other agent) working in this repository.
 
 WALL-E is a low-cost inspection rover for a model park. The repository holds two things:
 
-1. **Research study (RQ1–RQ3)**, done: motion control (timed vs encoder-targeted drive),
-   heading estimation (wheel-only vs EKF), and object ranging (HC-SR04 vs monocular depth).
+1. **Research study (RQ1–RQ3)**, done for RQ1 and RQ2: motion control (timed vs
+   encoder-targeted drive) and heading estimation (wheel-only vs EKF). RQ3, object ranging
+   (HC-SR04 vs monocular depth), was designed and coded but not run for lack of time; it is
+   kept as future work (decided 2026-12-02). Keep its code; don't report RQ3 results.
    See [`walle-pilot/README.md`](walle-pilot/README.md).
 2. **The WALL-E application**, in progress: drive a fixed route, check trash bins for
    overflow, detect and classify obstacles as trash or recycling, drive around them, remember

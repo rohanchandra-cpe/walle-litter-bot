@@ -7,7 +7,7 @@ SVC     := pilot
 .PHONY: help up build down restart shell launch fake logs agent-logs ps \
         sim-up sim-build sim-down sim-shell sim-launch sim-check sim-worlds \
         sim-park sim-park-check sim-route-check sim-bin-check sim-obstacle-check sim-trip-check sim-look-check sim-agent-check \
-        detect-eval
+        detect-eval pilot-analyze sim-export app-results
 
 # Gazebo simulator (walle-sim/README.md): a separate Compose project and ROS domain
 SIM_COMPOSE := docker compose -f docker-compose.sim.yml
@@ -44,6 +44,9 @@ help:
 	@echo "make agent-logs  follow the micro-ROS Agent's output (is the Pico connected?)"
 	@echo "make ps          show container status"
 	@echo "make detect-eval  score the detector on the labeled photo set (MODEL=yolov8m-worldv2.pt)"
+	@echo "make pilot-analyze  RQ1-RQ3: rebuild walle-pilot/data/results/ (tables + figures) from the logs"
+	@echo "make sim-export     copy the sim checks' JSON results from walle-sim/data/ to walle-sim/results/"
+	@echo "make app-results    application table (report Table IV) -> walle-app/results/app_results.md"
 	@echo ""
 	@echo "Gazebo simulator (walle-sim/README.md):"
 	@echo "make sim-up      start the simulator container (builds if needed)"
@@ -146,3 +149,18 @@ sim-agent-check:
 # Phase 3: score YOLO-World on the labeled ESP32-CAM photos (walle-app/data/photos/phase3/)
 detect-eval:
 	$(COMPOSE) exec $(SVC) bash -ic "cd /workspace && python3 walle-app/detect/eval_photos.py $(if $(MODEL),--model $(MODEL))"
+
+# Experiments (README "Experiments"). RQ1-RQ3 analysis runs in the pilot container (numpy,
+# scipy, matplotlib); the application table needs only Python 3 + PyYAML (host or container).
+pilot-analyze:
+	$(COMPOSE) exec $(SVC) bash -ic "cd /workspace/walle-pilot && python3 pilot/analyze.py"
+
+# walle-sim/data/ is git-ignored (photos, logs, trajectories); its pass/fail JSON is small
+# and is what app-results reads, so it is copied to walle-sim/results/ (committed).
+sim-export:
+	rsync -a --prune-empty-dirs --include='*/' --include='sim_runs.jsonl' --include='route_check.json' \
+	    --include='obstacle_check.json' --include='agent_check.json' --include='bin_checks.json' \
+	    --include='obstacle_replay.json' --exclude='*' walle-sim/data/ walle-sim/results/
+
+app-results:
+	python3 walle-app/analysis/app_results.py

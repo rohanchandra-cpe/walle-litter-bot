@@ -1,0 +1,235 @@
+{
+ "run_id": "20261129_180559",
+ "model": "yolov8s-worldv2.pt+qwen3.5:4b",
+ "source": "robot",
+ "photos": [
+  {
+   "step": 6,
+   "t_utc": "2026-11-29T18:09:07+00:00",
+   "place_kind": "bin_stop",
+   "look": "level",
+   "tilt_deg": 0.0,
+   "bin": "bin_3",
+   "bin_id": 3,
+   "photo": "photos/bin_3_step6.jpg",
+   "pose": [
+    0.9986,
+    1.0012,
+    50.5
+   ],
+   "model": "yolov8s-worldv2.pt+qwen3.5:4b",
+   "source": "robot",
+   "seconds": 17.271,
+   "size": [
+    640,
+    480
+   ],
+   "bin_detection": {
+    "kind": "bin",
+    "label": "bin",
+    "category": null,
+    "prompt": "wastebasket",
+    "conf": 0.246,
+    "bbox": [
+     162.4,
+     52.8,
+     425.5,
+     343.4
+    ]
+   },
+   "bin_bearing_deg": 2.69,
+   "rim_visible": true,
+   "items": [
+    {
+     "kind": "item",
+     "label": "foil",
+     "category": "recycling",
+     "prompt": "qwen3.5:4b",
+     "conf": null,
+     "bbox": [
+      281.3,
+      0.0,
+      400.1,
+      55.3
+     ],
+     "vlm_name": "foil",
+     "vlm_description": "A crumpled, shiny silver object with reflective highlights and some printed text visible on its surface.",
+     "place": "on_bin",
+     "obj_xy": null
+    },
+    {
+     "kind": "item",
+     "label": "plastic_bag",
+     "category": "trash",
+     "prompt": "qwen3.5:4b",
+     "conf": null,
+     "bbox": [
+      162.9,
+      22.1,
+      281.3,
+      64.1
+     ],
+     "vlm_name": "bag",
+     "vlm_description": "A crumpled, translucent blue and white plastic film object with a glossy sheen, likely a produce bag.",
+     "place": "on_bin",
+     "obj_xy": null
+    },
+    {
+     "kind": "item",
+     "label": "paper_towel",
+     "category": "trash",
+     "prompt": "qwen3.5:4b",
+     "conf": null,
+     "bbox": [
+      161.9,
+      291.4,
+      478.7,
+      459.8
+     ],
+     "vlm_name": "crumpled white paper towel",
+     "vlm_description": "The object is made of white paper, has an irregular crumpled shape, and appears matte with no shine.",
+     "place": "around_bin",
+     "obj_xy": [
+      1.269,
+      1.347
+     ]
+    },
+    {
+     "kind": "item",
+     "label": "plastic_bag",
+     "category": "trash",
+     "prompt": "qwen3.5:4b",
+     "conf": null,
+     "bbox": [
+      391.0,
+      0.0,
+      517.1,
+      99.8
+     ],
+     "vlm_name": "plastic film bag (grocery bag with handles)",
+     "vlm_description": "A crumpled, translucent brownish plastic grocery bag with visible handles and slight sheen from ambient light.",
+     "place": "around_bin",
+     "obj_xy": null
+    }
+   ],
+   "ignored": [],
+   "low_conf": [
+    {
+     "kind": "bin",
+     "label": "bin",
+     "category": null,
+     "prompt": "black bin",
+     "conf": 0.028,
+     "bbox": [
+      45.9,
+      0.0,
+      626.5,
+      343.4
+     ]
+    }
+   ]
+  },
+  {
+   "step": 6,
+   "t_utc": "2026-11-29T18:09:18+00:00",
+   "place_kind": "bin_stop",
+   "look": "up",
+   "tilt_deg": 15.05,
+   "bin": "bin_3",
+   "bin_id": 3,
+   "photo": "photos/bin_3_step6_up.jpg",
+   "pose": [
+    0.9986,
+    1.0012,
+    50.49
+   ],
+   "model": "yolov8s-worldv2.pt+qwen3.5:4b",
+   "source": "robot",
+   "seconds": 9.854,
+   "size": [
+    640,
+    480
+   ],
+   "bin_detection": {
+    "kind": "bin",
+    "label": "bin",
+    "category": null,
+    "prompt": "black bin",
+    "conf": 0.311,
+    "bbox": [
+     165.2,
+     214.2,
+     420.9,
+     480.0
+    ]
+   },
+   "bin_bearing_deg": 2.88,
+   "rim_visible": true,
+   "items": [
+    {
+     "kind": "item",
+     "label": "foil",
+     "category": "recycling",
+     "prompt": "qwen3.5:4b",
+     "conf": null,
+     "bbox": [
+      165.7,
+      111.4,
+      398.1,
+      220.4
+     ],
+     "vlm_name": "foil",
+     "vlm_description": "A crumpled, shiny silver foil object with some blue and orange printed sections visible.",
+     "place": "on_bin",
+     "obj_xy": null
+    },
+    {
+     "kind": "item",
+     "label": "paper_bag",
+     "category": "recycling",
+     "prompt": "qwen3.5:4b",
+     "conf": null,
+     "bbox": [
+      359.0,
+      134.4,
+      478.7,
+      231.8
+     ],
+     "vlm_name": "paper bag",
+     "vlm_description": "The object is made of brown paper, has an irregular crumpled shape, and shows a matte finish with no shine.",
+     "place": "on_bin",
+     "obj_xy": null
+    }
+   ],
+   "ignored": [],
+   "low_conf": [
+    {
+     "kind": "bin",
+     "label": "bin",
+     "category": null,
+     "prompt": "black bin",
+     "conf": 0.023,
+     "bbox": [
+      310.5,
+      454.0,
+      564.2,
+      480.0
+     ]
+    },
+    {
+     "kind": "bin",
+     "label": "bin",
+     "category": null,
+     "prompt": "black bin",
+     "conf": 0.01,
+     "bbox": [
+      20.4,
+      0.2,
+      596.8,
+      480.0
+     ]
+    }
+   ]
+  }
+ ]
+}

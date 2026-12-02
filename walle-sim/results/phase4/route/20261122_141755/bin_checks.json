@@ -1,0 +1,428 @@
+{
+ "run_id": "20261122_141757",
+ "source": "sim",
+ "checks": [
+  {
+   "method": "tilt",
+   "overflow_level": 1,
+   "on_top_count": 3,
+   "litter_count": 0,
+   "outcome": "overflowing",
+   "level_by_count": 1,
+   "level_by_height": 0,
+   "top_height_above_rim_m": 0.106,
+   "top_cut_off": false,
+   "rim_visible": true,
+   "bin_found": {
+    "level": true,
+    "up": true
+   },
+   "on_top": [
+    {
+     "label": "plastic_bottle",
+     "category": "recycling",
+     "conf": 1.0,
+     "bbox": [
+      162.6,
+      94.6,
+      190.8,
+      119.7
+     ],
+     "height_above_rim_m": 0.106,
+     "cut_top": false
+    },
+    {
+     "label": "plastic_bottle",
+     "category": "recycling",
+     "conf": 1.0,
+     "bbox": [
+      143.6,
+      96.8,
+      167.6,
+      119.7
+     ],
+     "height_above_rim_m": 0.099,
+     "cut_top": false
+    },
+    {
+     "label": "paper_cup",
+     "category": "trash",
+     "conf": 1.0,
+     "bbox": [
+      149.9,
+      97.9,
+      180.5,
+      119.7
+     ],
+     "height_above_rim_m": 0.095,
+     "cut_top": false
+    }
+   ],
+   "litter": [],
+   "not_litter": [],
+   "dist_from_width_m": 0.719,
+   "step": 2,
+   "facing_step": 1,
+   "t_utc": "2026-11-22T14:18:25+00:00",
+   "bin": "bin_2",
+   "bin_id": 2,
+   "level_photo": "photos/bin_2_step2.jpg",
+   "up_photo": "photos/bin_2_step2_up.jpg",
+   "up_tilt_deg": 15.0,
+   "expected_dist_m": 0.809,
+   "echo_us": 4208,
+   "truth": {
+    "overflow_level": 1,
+    "on_top_count": 3,
+    "litter_count": 0,
+    "outcome": "overflowing"
+   }
+  },
+  {
+   "method": "tilt",
+   "overflow_level": 0,
+   "on_top_count": 0,
+   "litter_count": 3,
+   "outcome": "litter",
+   "level_by_count": 0,
+   "level_by_height": 0,
+   "top_height_above_rim_m": null,
+   "top_cut_off": false,
+   "rim_visible": true,
+   "bin_found": {
+    "level": true,
+    "up": true
+   },
+   "on_top": [],
+   "litter": [
+    {
+     "label": "paper_cup",
+     "category": "trash",
+     "conf": 1.0,
+     "bbox": [
+      25.4,
+      129.6,
+      95.2,
+      179.3
+     ],
+     "obj_xy": [
+      1.261,
+      1.503
+     ]
+    },
+    {
+     "label": "can",
+     "category": "recycling",
+     "conf": 1.0,
+     "bbox": [
+      146.7,
+      134.1,
+      187.8,
+      171.9
+     ],
+     "obj_xy": [
+      1.437,
+      1.422
+     ]
+    },
+    {
+     "label": "paper_cup",
+     "category": "trash",
+     "conf": 1.0,
+     "bbox": [
+      227.9,
+      126.5,
+      263.5,
+      157.8
+     ],
+     "obj_xy": [
+      1.728,
+      1.413
+     ]
+    }
+   ],
+   "not_litter": [],
+   "dist_from_width_m": 0.737,
+   "step": 6,
+   "facing_step": 5,
+   "t_utc": "2026-11-22T14:18:40+00:00",
+   "bin": "bin_3",
+   "bin_id": 3,
+   "level_photo": "photos/bin_3_step6.jpg",
+   "up_photo": "photos/bin_3_step6_up.jpg",
+   "up_tilt_deg": 15.0,
+   "expected_dist_m": 0.808,
+   "echo_us": 3085,
+   "truth": {
+    "overflow_level": 0,
+    "on_top_count": 0,
+    "litter_count": 3,
+    "outcome": "litter"
+   }
+  },
+  {
+   "method": "tilt",
+   "overflow_level": 3,
+   "on_top_count": 10,
+   "litter_count": 4,
+   "outcome": "overflowing",
+   "level_by_count": 3,
+   "level_by_height": 0,
+   "top_height_above_rim_m": 0.155,
+   "top_cut_off": false,
+   "rim_visible": true,
+   "bin_found": {
+    "level": true,
+    "up": true
+   },
+   "on_top": [
+    {
+     "label": "plastic_bottle",
+     "category": "recycling",
+     "conf": 1.0,
+     "bbox": [
+      123.3,
+      98.9,
+      183.4,
+      119.7
+     ],
+     "height_above_rim_m": 0.092,
+     "cut_top": false
+    },
+    {
+     "label": "paper_cup",
+     "category": "trash",
+     "conf": 1.0,
+     "bbox": [
+      113.1,
+      97.1,
+      148.4,
+      119.7
+     ],
+     "height_above_rim_m": 0.098,
+     "cut_top": false
+    },
+    {
+     "label": "plastic_bottle",
+     "category": "recycling",
+     "conf": 1.0,
+     "bbox": [
+      124.9,
+      103.8,
+      192.0,
+      119.7
+     ],
+     "height_above_rim_m": 0.077,
+     "cut_top": false
+    },
+    {
+     "label": "paper_cup",
+     "category": "trash",
+     "conf": 1.0,
+     "bbox": [
+      135.7,
+      102.6,
+      174.3,
+      119.7
+     ],
+     "height_above_rim_m": 0.08,
+     "cut_top": false
+    },
+    {
+     "label": "paper_cup",
+     "category": "trash",
+     "conf": 1.0,
+     "bbox": [
+      154.5,
+      98.6,
+      189.9,
+      119.7
+     ],
+     "height_above_rim_m": 0.093,
+     "cut_top": false
+    },
+    {
+     "label": "plastic_bottle",
+     "category": "recycling",
+     "conf": 1.0,
+     "bbox": [
+      134.0,
+      90.3,
+      196.6,
+      119.7
+     ],
+     "height_above_rim_m": 0.121,
+     "cut_top": false
+    },
+    {
+     "label": "can",
+     "category": "recycling",
+     "conf": 1.0,
+     "bbox": [
+      117.1,
+      85.7,
+      163.7,
+      119.7
+     ],
+     "height_above_rim_m": 0.136,
+     "cut_top": false
+    },
+    {
+     "label": "wrapper",
+     "category": "trash",
+     "conf": 1.0,
+     "bbox": [
+      141.1,
+      98.7,
+      162.4,
+      119.7
+     ],
+     "height_above_rim_m": 0.093,
+     "cut_top": false
+    },
+    {
+     "label": "can",
+     "category": "recycling",
+     "conf": 1.0,
+     "bbox": [
+      142.6,
+      80.0,
+      176.4,
+      114.1
+     ],
+     "height_above_rim_m": 0.155,
+     "cut_top": false
+    },
+    {
+     "label": "plastic_bottle",
+     "category": "recycling",
+     "conf": 1.0,
+     "bbox": [
+      123.3,
+      83.5,
+      189.2,
+      112.4
+     ],
+     "height_above_rim_m": 0.143,
+     "cut_top": false
+    }
+   ],
+   "litter": [
+    {
+     "label": "wrapper",
+     "category": "trash",
+     "conf": 1.0,
+     "bbox": [
+      127.0,
+      144.0,
+      156.1,
+      173.7
+     ],
+     "obj_xy": [
+      -0.421,
+      1.41
+     ]
+    },
+    {
+     "label": "plastic_bottle",
+     "category": "recycling",
+     "conf": 1.0,
+     "bbox": [
+      214.9,
+      131.9,
+      296.2,
+      162.7
+     ],
+     "obj_xy": [
+      -0.32,
+      1.683
+     ]
+    },
+    {
+     "label": "can",
+     "category": "recycling",
+     "conf": 1.0,
+     "bbox": [
+      29.0,
+      132.5,
+      64.1,
+      164.8
+     ],
+     "obj_xy": [
+      -0.652,
+      1.338
+     ]
+    },
+    {
+     "label": "wrapper",
+     "category": "trash",
+     "conf": 1.0,
+     "bbox": [
+      62.3,
+      145.2,
+      96.1,
+      177.5
+     ],
+     "obj_xy": [
+      -0.476,
+      1.313
+     ]
+    }
+   ],
+   "not_litter": [],
+   "dist_from_width_m": 0.719,
+   "step": 10,
+   "facing_step": 9,
+   "t_utc": "2026-11-22T14:18:54+00:00",
+   "bin": "bin_4",
+   "bin_id": 4,
+   "level_photo": "photos/bin_4_step10.jpg",
+   "up_photo": "photos/bin_4_step10_up.jpg",
+   "up_tilt_deg": 15.0,
+   "expected_dist_m": 0.81,
+   "echo_us": 2999,
+   "truth": {
+    "overflow_level": 3,
+    "on_top_count": 10,
+    "litter_count": 4,
+    "outcome": "overflowing"
+   }
+  },
+  {
+   "method": "tilt",
+   "overflow_level": 0,
+   "on_top_count": 0,
+   "litter_count": 0,
+   "outcome": "clean",
+   "level_by_count": 0,
+   "level_by_height": 0,
+   "top_height_above_rim_m": null,
+   "top_cut_off": false,
+   "rim_visible": true,
+   "bin_found": {
+    "level": true,
+    "up": true
+   },
+   "on_top": [],
+   "litter": [],
+   "not_litter": [],
+   "dist_from_width_m": 0.702,
+   "step": 14,
+   "facing_step": 13,
+   "t_utc": "2026-11-22T14:19:09+00:00",
+   "bin": "bin_1",
+   "bin_id": 1,
+   "level_photo": "photos/bin_1_step14.jpg",
+   "up_photo": "photos/bin_1_step14_up.jpg",
+   "up_tilt_deg": 15.0,
+   "expected_dist_m": 0.809,
+   "echo_us": 4061,
+   "truth": {
+    "overflow_level": 0,
+    "on_top_count": 0,
+    "litter_count": 0,
+    "outcome": "clean"
+   }
+  }
+ ]
+}

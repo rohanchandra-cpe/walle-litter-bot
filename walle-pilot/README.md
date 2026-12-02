@@ -8,9 +8,13 @@ experimental protocol in Section IV of the draft:
 |---|---|---|
 | RQ1 (primary) | A: calibrated timed 50 cm drive vs B: encoder-targeted stop | `pilot/motion_trial.py` |
 | RQ2 | wheel-only vs EKF heading on the same open-loop ~90° turn | `pilot/motion_trial.py` |
-| RQ3 (exploratory) | HC-SR04 vs Depth Anything V2 (+ calibration) on the same placement | `pilot/range_trial.py` |
+| RQ3 (exploratory, future work) | HC-SR04 vs Depth Anything V2 (+ calibration) on the same placement | `pilot/range_trial.py` |
 
 Fixed scripts issue every command; the LLM agent is not involved.
+
+**RQ3 is future work.** We did not have time to run the ranging trials, so RQ3 has no data
+and `pilot_summary.md` shows 0 of 64 placements analyzed. Its protocol, scripts, schedule and
+analysis are kept unchanged so it can be run later.
 
 The pilot is a rehearsal of the main study. Its results are labeled PILOT and are not
 pooled with main-study data.
@@ -240,7 +244,7 @@ This writes `data/results/pilot_summary.md`, `pilot_summary.json` and the figure
 - **RQ1 and RQ2:** a paired one-sided t-test on complete pairs, an unadjusted 95 % t
   interval, Cohen's dz, an exact sign-flip sensitivity test, and Holm correction across RQ1
   and RQ2.
-- **RQ3 (descriptive):** valid fraction, AE/APE on valid readings, common-valid paired
+- **RQ3 (descriptive; not run, future work):** valid fraction, AE/APE on valid readings, common-valid paired
   differences, joint success, latency, and breakdowns by object, angle and distance.
 - **Accounting:** attempted, failed, externally invalid and missing counts for every
   condition.
