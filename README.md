@@ -11,6 +11,13 @@ encoder-targeted straight motion (RQ1) and wheel-only vs EKF heading (RQ2). A th
 ultrasonic vs monocular depth ranging (RQ3), was designed and its code is in the repository,
 but we did not have time to run it, so it has no results; we keep it as future work.
 
+## AI disclaimer
+
+Claude Opus 5.5 was used to write the code for all parts of this project: the ROSA agent and
+tools, the ROS 2 nodes and launch files, the firmware, the simulation, and the analysis
+scripts. Testing in simulation was also done by AI. People also verified the system in the real
+world, on the physical robot.
+
 ## Goal
 
 Inspect a park without a person walking the route:
