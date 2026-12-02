@@ -2710,3 +2710,15 @@ Work done before the ledger started, summarized from git history:
 - **Decisions:** RQ3 kept as future work (ROADMAP decision log, 2026-12-02).
 - **Open / next:** the paper's "level ±1 8/8" vs `app_results.py`'s 5/5 (missing truth levels
   for run 20261122_145845); commit of the submission work, when the user asks.
+
+## 2026-12-02 — Bin level accuracy: the paper reports 5/5
+
+- **Asked:** settle the paper's "level ±1 8/8" vs `app_results.py`'s 5/5.
+- **Done:** the user decided the paper reports **5/5**: the true levels of bins 1, 3 and 4 in
+  run 20261122_145845 were never recorded, so only 5 of the 8 fair-test bins can be scored.
+  `ROADMAP.md` Phase 4's robot criterion gets a dated note next to its original "8/8" (the
+  2026-11-22 text and decision-log row are left as written).
+- **Verified:** `walle-app/results/app_results.md` already shows 5/5; no other current doc
+  claims 8/8.
+- **Not verified:** the paper itself (not in this repository).
+- **Scope:** In scope. **Decisions:** level ±1 reported as 5/5. **Open / next:** none.

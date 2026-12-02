@@ -233,7 +233,8 @@ clean). Plan: [`docs/plans/phase-4-plan.md`](docs/plans/phase-4-plan.md).
 - [ ] On the robot: the same states with the real bins, accuracy recorded (user). Target:
       outcome right in ≥ 0.8 of bin checks, overflow level within ±1, litter count within ±1.
       *(2026-11-22, three runs; the rules were frozen after run 1, so runs 2–3 are the fair
-      test: outcome 6/8 = 0.75, level ±1 8/8, litter ±1 7/8. All three with today's rules:
+      test: outcome 6/8 = 0.75, level ±1 8/8 [2026-12-02: 5/5 on recorded truth, as the paper
+      reports; run 3's bins 1, 3, 4 have no recorded level], litter ±1 7/8. All three with today's rules:
       10/12 = 0.83. The misses left are detection: items not found, a box covering only part
       of an item, items on top merged into one box.)* **Accepted below target (user,
       2026-11-22):** the limit is the camera, lighting, model and one view per bin, not the
